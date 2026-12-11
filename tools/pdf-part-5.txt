@@ -1,0 +1,281 @@
+euOG4gffSZuyMBEYq58ipYPHM2aDS5H9K+G5NSRT9C2BlRSrDWLzDlzBRxVi+WYxAoGP/3ClKtPC4ulO7gZVarsMHvTeguoU6YuMGhZIYcFabJGkO9XY6LhjZMFPa062i3Nckv68td59MlxJE1l9G/qWNeV4QJEIF0H4ZggFoNcn6LoQCwFPe2SQCqKJDmSH3R+zPhmY1EJMRIZV8PF4xXLQbNc2mGYEIro6LIVAq93bDR+dF64ic4nN0I6LcQKldNMpE5nqQhwJbe+prfCYEZ0YWexS/t+q6LO70ZpFxWnAPFpIPM6/iB9gZLgZBXK0RF1lA46WI7ie6XTN/6A06aHcQmQpDMWhgF9fdpCTKIww5CpsXC8gELeJ1NjkcsF9Gfd4bsLEkk6aRGOmvT0OMhy+850rY1lC3p7nWvwP33Ra//UVKnyxhgvGn731XtsFIhpU/c7e6v5Z7z3szt9DK4X8Md71rF8bR8t7TkKJa07UokQHzx8BrtNz2DbBs2NcWKRHQ0yai77wVOceOQM/vpIC4fsO4k959aRiI8EN799/TNcfN5It8x7/t7C0QdNfdX1FooefYMO7V15Hnuug0ef3aLHHA+RStgs3K2e046bTTy2HUe318GGx7bu3Nny1A1bifBHf3QYvpPdJVFweItFOMCVT6vmS55/pj02WEsxHELlinx+QTOXn5Aj7TQRhIuY2DDGOaX8Q1j+VVBCIBS0yE5yyfmE5obZsqbAgUMDSEMXY22VWhLo9QwaJTZYCSZMnMhy1csR9z1O7257Ua9c8oZJvH+IUrqGsOEg3DAqlAMEQsZQQlAUEqvstmBKqKhkaenUETUq1CTUqDjaqD40Y6dve18JNfK6cCAIFzEIIWQlBCZQBIiCSX8MavIS/1ffZtPlV+PEYrR29XL0k09RWrAXEU9QsBWxksFgCPp+eh3hK69iIGYRy2eItjxJoyOQkQgoiXBLrJswhcf33oOTl/2RiBVCkBweF+gW0wCWhMBwkH6Y361SnHnHC0TCNZSigzT1tHPjpcckjhGvrblJlSqvhcVsvi6eFF/IZ3VEWgGT5hq0r9YKuyLCLUPnMFdqKSbMFHSuV2Pmgco6xJiGMZUotxCQqhPEMpDtgfyAjtyagM3Iza5YBrIDavj8pS0IY+zPLZ2fFl9qKBIYlWLQ0bUdw2kmJsSb9DSnByK1epBur24+WynoHD7XlXPKo/UQFHR0Wnn6b6uc8DKVaLiVAjztiOJntVgvdjN8gWJEtesKli7MVAp8F0JpncYiAzAlaqM5fcvBQzc0pOizolFBLGXS06VNyBUKISSpuhC2Bb39DgUnYHSoXqFI14YwTUF3b4lA6rb1EkUoZFKTMckWAgo5F+Aj8Ok/vtHPTpUqr4fxnFJuuWpmOiXiAwBT9zv7DQnv51Z287u71rKuRTfYXDC7hpOOmsVe8+q3uczpX74H15Pcet2xnHL+MsK2geNJvnfxQbR15tl/rx2Pyn/+iodZOKeOex/bzK3XHUvrlhyTJ+h74KecvwyAW687dvj5CYdP5xMnzuOU85cNT6+8lojZ/OLbR2xz2QqjlxtNruBx859f5qkXOsnmdeDy8PdM5mMfmEM6GRrTrGdHWHn3JXS9/Fdg60j4Q9/fZ5cJcNjxgOou45J9RMej++7dVDKLmDIHcYOfrs7xoS924YXXomS0XOI0gqj8EyCEGI4cZcx6itKn8EIXB3duwhACUS5YHIMqR29MQarUT01dBtMOM7mhgScXH0VJ+BRViAfPPJu/z5vO8/vvjejsoisEwkkgXH2f2BOSGAHgI/FxDB/f0BEofVu58uOu/41YGYzahq2mb/tv9OvZsI+hongoug1BvyEYBHIEDMZ8ajzIxyXmYR/HC6UgnmReXQ3P7nUIHT//Cf22IFY0yEYgUoIZ555Fa3+BaAjazQ7qH3yZ7kgUMxB6P4ZtZq9eySf+8iBR6jH81KjxC5TQvQkt5RMYPqYT8Lnb/sGZd24hGglRig4R70lw5/uPCVUFeJVdzXNMOT+XVWeYo7K3+reMRK4rj66EcHjke5XrG5OtMUzFUVwOTxEICzKNAqVgqEfRuVZRGNACunLGqtj0mUApr8WyOSrdJUyB5zi+6ZNqvXGlWjZgqJri6PeRaAEclK0Ecx0wtAWMlBb2xS7A0F7bQfnP98GX+v/SBXdQp5SE68CKQ6hGb5wK9Hp9v/znlZeRWtj7LuTbwS2Ck6VihI5UWoD7TrlpTzkbT9igAoFto3L2xN5p+fsKp5S+1zynMWdFQgbFoqS700UhSaRMmppDJJIWvT0OnVtK+C4kkxY1NVp0Vy5W+vpcOrtLhGxBY2OYWFz3WXbdgK4uh0LBA4LmqgCv8nbj1KUjLelbnrqBh76/Dw99fx+KA+M3bT3v0gf4+IX3cMr5y1i9cYD+QWc4VWTx/AauuvAAbr3uWG697ljWbBzkih+NCMYLvvXIGAEL4HojZ6zvfuW9OOXnkycksLeT8jse111yMPc+NjLuiY3agmHV+v5x54+G9VnwN9cePTytMr7R6Syv5OZrjgLgt987Bj+Qw8tsas/yhSseZtX6fs6/8hH+9ngr2byHbRncet2xfOZje5BJhRFC4AeSR5/tYOk1j3HK+cv4xFfu5Ve3rRrzPn2bnhg+HhUB/lbwlotwgAP3El2bzl8Qq833YyoDN9rDg3skaPqMw3JXQWlgh7pGpfMm1g+vYM+XnqEUy6CEjkYHr5iv7FiAKV1avvh1Qk1xSkqSGfKITTSZ/IfbEQEc9qsfUZPNMbmti/sm7UHd4w8gr7kc/nw/6rEnsIslsp6FH9gIz0ZKG8MLhm/b7krCgcT3hmDp11mRSPN8LMnydC1r7BrSTzxJ3oZ4oCjMThJqaaOrs51cERIz0wxctJSBC75EPjpIQgK2xBVp9vvn42R7+qlJZ3jqyCWsm9yAX8ojpU+ATVDfAGGFMH08a5wvUeDiYpIPBBMuf4mf9U4lnN6CZ9RyQH2M/Ndnin32Ea/LM7VKldfK80z5dTQe7F6R2PkspBu0/K38NBlA3WR9GlRAblARiowV6qPnrzxvmCrwfRjqUlvlmVfmHC2mDXSu9GjbfmPUUjY+W5id+QzPRD+vVmY71YIBUweUh9cRBFo4h9L6DUt9YNaUBbnUtn+B1CJZVjpXBuDmwUyAM6Rfwy6L7/L6Kk12UPo9jIReF2EQURAWWBmwM/oxOgkCAaVB/SeD4cg3rl83dKh17+BJxs/rJiULccdV9HZ5uK4iEhE0NYeoqw9RyAd0drgMDfmEbYOaWhtDQC7rM9jv4wWSWNwimbKGc9xdR9LV5ZDPe6TTIepqwxim4SKtFHxuy2v/hFSpsnN44DJ93b2tiGndzEN43wVPD/9FM1PGXc/1lx9Gc0OMW687lrnTM5z39Qc49QItEE85f9kYkb1o/tgI+KJyRFzK8cXH9EkpYtGRgOaSBQ1bzfPK9xiN8YpoplG+5Xblj5/m/YdMA2BgyCGXdwE4eO+JnHL+Mj524Yj39/f/46Bx1z2a39yxGoB8weNjXxpZdtrEJPNn1fLQP9r4+ZWHD0+/8TtHDv+/ItpXru3nwCXNXPXl93LWh+fx428exv/78Lwx71M77T1jjsm2SDXvucusJuFtIsIBpghR7Lr4ALF3cwPSDJPuSzCwT5ZFl27iN0/1IaV81XXk4w57nP4FcvMXEfYKunEEo6NXmkCAQILj0/HLW+gY6KSzrw8zUISAhz91Hq4VEBv0ScfSpD7wAd5X7MbccxHPX/4Nln/7FNqPP5hn4mki37+eVd++mlWXXEHbt76Pv2UAUbm/vQux+mB5OM3K//o2M/GZbPrEyVM3L8L9J36EcKmAa0DRrqGPWg5ds5mm73yd8MYckcYU6Z/9lDVnL6XfkFgyoCRANc8l1uEzyZWYEYMZn/sqyvARQmApgYFBUZgEWNjeOIWuwuL5thzpL60mV59COOAU9uAz708MPH7qrLc89anKu49HctNWBJl4zdQFhpyxuyBRM+KQAvpr2rdFYoYh3SRI1QrqJ48uvxzfAUUFOqI9etropUa3ua9MN4FIdOtGQWNzzwMUVvIKbs98XHXKe9TZPQamW6kFkQL8EhQHwAyXXUg6dR53UI6Y+0qLct8vP/fAyZWj6Ta4WTBTI6K9ItyJakHv9OrtdnpABICl7zT6ORARHVkvduqiTCsOkQR4VsPQIfk/9r6n75cpL+9lBno88lmJZQlqG2yaJtoYhqCzw6G320MqSSptEoubuJ5koM9HSTVmXxXzAbkhH6QimbCIREdMJYcGPXr7nNYgOCcCn8ru+CeiSpWdj6Mb8nRt6/Xe9Q8PR103Pvajba7n9C/fQ0tHbvj5dZccDMBzK7q3mvcr5ywBRqLLZ500X4/FfWXYcYQTD5+xna1gOMr+WrjpO0fR3qVvbn/umw+RiOtaOtMUfOjIse+37JGWV11fflQee4Xb/7aBT178N5obYvzbaXsMT99798YxRZ5Pv6gPwT9e0o9nXHQvv7xtFbGIxccv3LoR0Iq/fHX4uADUzz5iq3kWn3YDAHdfvccXXnXwr4O3jQiv8NQpCfG5mckVgwkb4dRhTy1y+mMG7/ufZ+mlBI4uVwxA/xKOIk4YKwpJASIcG04JeWV5pURiOQZDHeuYmrKIHH0y+25Yz8buLVgiweQ6m+4vLuXlEz/MlmyO0I+vRdkhCKeRro1RnIxMp9j9kouxT96fBRkwf/FfWL+4lmdmTKHkDoKjCIKAfMvzLD/6ePouuAjaW/B9Hz8IcPNFSjffxLqTPsiaUz8Kd/8Z76brkS88rZtg4G8VTS/hgAeqkOOFxhpCTSlm3vkHagYGmNORZeFjj7FloyTZ24kpXUKBpL7oIoWDlwoROfPfqf/a+aSxyDXUEXvsbrYcegKeXSQSKJTIsQWPp12DxS+voGnpF7GjaQxhQznXNIq2Q5O2vpugA2gBRSX5yI9Wc9CNLYiFYWw3BkY73z7JXvqDuYmaXfNpqVLl1Xl+oGZw1Yq/Rze+ZGzqbVfD6WmVr1cuD74rGOxUZHsVuX5FuT3B8Dyjo9oKoUPUr/iCjkkdG0UlJWXY3YixUfDhtvOj3lOgiDNg/YGv1n9cbQgtDZb198i5A7bURZFSahMpNwd2rf6/dLV/t6q4mMiRiLg7CJjg5ctBiJiex4hpQR7KaGcTw9KR8YpfuO+Xm/3kQJW9FD1XO6fYJnR60/sO67qt/+CeX6UcGa4zgGhcUFNvMWFyiETSoK/Ho7PdpVSQhGyDCRNtQDA46FPMy1dczAgQilTGHnUhI8jlfIrFAMs0SCZshCH+F86dstVBqFLlTebuqxb+DeDYr764zQTr1MS9hiOu09/7mW2u69fX6NSNUy/QwrqS8rF64wAA55366q3YN28ZEfGJVxQz3vd466suvyNURPe5lz7Ag0+2cclntIitpL9YpuDG21fRumUk8/SU85fxqZMX8LHj5261vh9eeggAHV15Orq2zlY98YgZ5AreVtH/pectGfP8PYsmAHD3w5uAkXPxKecv42ejoucVFhx/9ZhI+IwDx2+su/fpv0Egrhv3xTfI2zY6efv63qPOvmXjPb2Z2Zj+GpC7Eazu4PbLJ3NCQiDwKFnJ7XmobBPlleizDYJFH6Br3X3M78pBNM4L53yGaXf+mY31MZoLBby4zQYnwr4vv0RImVhejmczTdTPrGdNRztHbBhAxhK0WSUwGsnPzRCEoPhiB4u9ASCOWRrimcZJ1E9PIFcOEHvpr/BykbaPnoSZNpGhFIVoiIb1fdTOSrFqfRv7+AXCwkYoY8wRKiGJuAZrL/g8PH4nvc9vYLoq0aQM8sIiLhX0D4LTS3bibJIuOCLPs5E0+/zyBp740rnM7/HYVBMlmo4TC1sUAkWpr0Ru1l6898m/YmSz5FP1JB2Gm26OvxOlHpEI0zZUYs7Xn8TZbQ74JhZxEslW+s/a3RBCVH8kq7zlXFbWurfTfUNtg3PmULeWeDq2KmiYIujdPGKLEolrgVt+Okzl62AYikCqMcWbej41Zt7KslZZWhsJKOUqpZ1qeAlZtjysTKkUH3qAFVKk63QOesENuQd1/njwU03fSyrXjUil88y9IQindbQatAuKoFw0ra21sdPaJSVw9DTD1N9vMwzF1rKTiq1zu92h8rLl161k2apwEGIx1Iuhxb2fHrgi7CoraSDLLXYUCkn9pBAKRXubg2HqgQS+3sLKdpZL6st7R+EjCYUEyZRFwfUpFnzskCBf8KnYE0YjJsWSR4A6Gs6993V+FKpU2Wk8cNn0iBNNFmWxmH7/ZWuHxptn2dUL+4EMQHrSYhad8tPtrnO8QsW509Nc+cUDhue58U+r+MSH5nH+lY/Q3pUfM+9JR83kj/eu5+bvHsUZF+mvyWnvn8PJx8ziZ7euoLuvyD57NHDUgdt3LgkCiWkaFIoesajNpvYsxaI/fFJLJUKYhqCxLjpcHJlKhBjKuWOi2DvKo892cOCS5uHtv3bpgSTjIc679IHhwtLKdq5rGWTptY+PidqfesEyJjXFh4X/jhZ6Pn3TaeR71wGv1rJ+X0C98ztmvhaUUtZhP19Z/LtTb/kMYBgK2Rvh6Loiv/+33YghMbepErdN0NfHX2ZMZrd0A3LLAPPy/bh2iZAf4/mIjT2/mbhrMDDUx6JHn8JongcRicx30DlzMf31SYY297H3kE5h8UzBynSadGMjDg4RZbOu4HBYawuGZ/L8ZV8kee3/MKN9I8WXN9B75GFYmXqiX/wM9kWXEgoc7I3reXLJPkzKF8n09ZGMZgjCY7teOkjswODeqQ3slqih1LKJxo6XiGVmEXGgFDIwJSgKmCKGaeTIlSQvNNSQyAEnncyeP/khfsrg5UQT9swp+FsGUNMnsdudtyGa5+AFEgvwLYWlFJYxvo2RUhJHGFzyl818/+85xJQYEgtV6uWMJRNX3Hx4w6tfslep8uYivgyxVfO73te5snRnJW8bBKkGQb5bDqefTJgl2LJuJD1idJpExRkllobC4Ni0kxFZPSLCFfpunO4HCarst+eXY+sVOa6D1xXbQf0YzkAur+cLRfTFQe8WiYdNjGzpk4nvFD4gfpsIYoS8nHY+EcZYET4sxIW2HjRDWlgLE4pbIFoHIqQ9wZ0eCNdrG0MjpKPgsQnaXzycRi2LnNn/v3w6NtBRiKhRwlsOb4XC0/cK9PiTYJgCYUiKRYlhKrI5fQdTlt3XE0mDcFQwMOjhOiOCvr4xxJauEqZQJDMhDFP0dPbkpsG/FXbOx6FKlTeG9gfnxeOWvrjnNue5auEvEJyljUhHmHHw+UxZ8vGt5r/roU384o8rOfmYWZz2/jlbiXLQwvKw/SexfE0fZ588n0XzGzDH6S541U+eYeX6fjxf4vn6OxkJm0yfmKS5Mc7Hjp9LseRTXxMZbmj4Wp1FdgSp9DnT8yXrWoaYPinJH+9dx+oNg6xY1zc8nyHANA2iEYvv/8fBJOPj2xI++UIn1/z8OQxD8LvvHcOyRzYxoSHOonn1Y/bXxdc+zrcvPIBzLrmfwZw7vA/X/O1bdLx0+5h1KhVsV4SDdkpRKHncV8f6wb8R3tYivMI1929o+c8ne6bkM1Ow3AGiRpjcmhZ+cuZCzto7gR3YSJMxLihie27aRYf1v7uJly64kGmDLjPv/i3RY0/EkrDxmqsQP/wuRSuDt2EzC4I8jmFiegbtn76A/DM30lCQZM6+CmvpJzEIk6dEp0gQzJtMRpr0BSUs3yfctIjEk3fQ/qGPE9zxByYEiuftJLvNjDOwYZAF7gB2YINQ5AyD3hcfYe0TD7DnuRfT4Ie019+obQiUj8Dib5MnMyVtkyz0s3nBYcy/6/fEAhPT0I4tRVwST2/CWrAbedHKyswU9nnpZYbmTCcWhHD/cR+PH3IiMy/9ItPP+SyidgKEx99XChDKxxcWQoGpsjhGnIe6fT5w6V2w2/4YoV5cr4ao7OG2c/c699iU+NlOO/hVquxkToHocyi7hrYWUGkDgV8u4q60qY9nBPkBNSZ3vPJYiXin62Cod+vcb/UKEQ7a4nC4k2ZCUMrJcuRbDT8GY5bW85dQ1DUL3IJEibJDyqAsS1z9WCKsaoxO53zxjcJRE+9N9nRgG4IxkXAzpi0MzZiOgMuiLrg0hO6hEOS0OC91aKEuTJ2CIgArgo/i+KkOZQsBZczkb7MNgoMV6mSFPFKhrMqogrIYl0h8Kj7tEgwIRyGXD6ittzEM8APFwIBHEIwk+1QuTgxbkUrZFAouuaK81OfsK173Qa9SZSfyi8umR5qjySLgH/vVF7drYL3syvnNWFa7FU7xnnPuwrTHv3//X794ni99chGgRbZlCn59zdH4gSRkj2i+J57fwjPLu2ndkmNtyyCxqMWMSSnO/sh8pk5M7ryNfJvR2VvghVU9dPeXuPfRzeQKHg21UU49djb7LGwck3pz90ObOO590wuJAqEAABoBSURBVPjxb17i3FMX8NEv3bPNXHcn182TN5yAkv6rinClJA9ftx+w7SLc18o7QoQDPDKk5p7wg8dfHojXgx1gG0lUCWa0dHDfd+YyxYwABqLcbjIQFtu6VCkClq+wPAfR2YVqbkYImyAESg3RaUxlYM8EUw86GfN/riXmQ9aE1bP3IhLrp7Z9gMZb7sc9Ym9sZeJRYlNtHbkghdcYpWZgkEJdmHTg8c/EBGZv7CQcDUivWs/QtGnE6i1WDkoO7u4m5FvkTUXMUxhSoEyB8BUqBMpQYyL9JQKEEvzzsEOY1tlKl2Fgdg+RufmXNB9+JJ4VwvKh+68/p/+kLzPX6URs6aZlyUKGshlm33wd9gc/SEkERH0D3zTwgQg6z3tcZAHXiGEpiYFkUFkcdOmfWR7bA2riqMAFw2X3Yi/LL9r/HfN5qlIFYG9av2XCxQA1DVBJUwEtxIsD43mGAygMY2sngoqPeCUGPtLqXlH5iYg2Cga7tGQ1bUUsBVZEYMcE7et8PAl2SNHQbGBHFb6A7hYf0wQvgEK+MkY5LOJB4qMIsBSUnK/Yl+eO8W6vKYFpJMCwta1gYQtEMnp4VlQXdkoHgmw5gm5pX/BIBpwB7vThrN2gZ8f25i3R+/j3Fa1iYuoB8b5gbeMB4S1mY7y1zTNjFDFxKctxrDBEIgaDgz6NTSGUknR2OcOv6+0KkIBLqBZOH98HrUqVt4i/fnfPRiVV5+hpUgZnhG31dwAvsP4C7DHesrHamez7iVvGXe9QzuWm21/mwafasCyDmlSY//3P9+3s4f/LcvOfX+b+J1opOQGeL9lteoaLzl1C+hUpMo9dfzReoW/cdUx/72dpmqdF+/q//4Du1aOz31TfsV99qW5njfcdJ5r+667n1LUrfNpCzdiU8Owh6JzJfukN/ObfFjEpBGHDwxf2tpvOe+DbEhOJUAZ5AXFp4BgQdiH77P10HnksdR1rSIemYlgBDGVZPbUZZ8o0Ihs2MSebJWeaJFwD94UHefnDJ7Dgl3fCkQfx1wMWs097P75lkDVL2NEoxvEfYNKnv0nL7s0EE5uQm/qZl+vR94HXreGF/Q7CG+jGBZKE2aN3PaXaiWNy3gt4xFwb3+/lvobJ7D4xhROOMHFNLys8FyucoqgKTEqGcI84jhm/+g3L5s1lYmcn3Qcewvvu+QPhSoQ90A2FDCW15YI5/iWLBAzl0SJsvvHXPDfcuxxmTcf2+vBUiFlWlp98ZP4pRzaHf79zj3SVKm8OC9lUE8Xsq5skGGjTUVwB1DQL+jrUqOi3xhyV921HFX5R/3/EdWVsdLySkmKXp7tA/WSBU1BEUtDdGuD6MHmugVTg+YrAV/S2S1IZKJQkRggG+hWWVW5yo8AL9FiDcv54ogaiSUEhGzA0JJk0N6xWviz809Qv+7/AtfFIRsYdA6wI+AWwY9oPXNiAp6PfZpi808dRv4YnL9vaWGpcLgPjg7DaMJlV6dgpy6mjhtAB/KhhqaEgVNqg6vyXWOA+wZ5iS+18s001xXoGCQvlE7VdajMGvd1FAhWgUFeUOOvS13xAq1R5k7n9yj2aQib3CyEWjJ5uCD5w9FdevGvZ1QvVvp+4lVjttt1JOrrzNDfEd/lYu1YtY2jLiwy0PYdfGsLJdvJm1Tdb4QRWOEk4NZFk43ya5h9HomG3N+W9t8fj1x+DW+hlqBiEUxHzTgRHjn5dKvWF9y996Qe74r3fcSIcAKXEHr9eLV8aqMUysvhuHluk8dY0cNGJ67jyiKnYhSROPMCghO3FR2V1SN0HelurBkTgsfGRx5h+8MEEwsBct5YHF8/n4NoZdIQ9Wje1sdhpI1xoYDBewPnhz+m58kIW/O1J3AV7EXIk9zVNYNK0WurzCsdxqb/rbsIz5vL3KTb1TYto7O2h5olbUFMOoP/aa0n96R7a+5YT9gSZ3RYj77yRuMxsbe1S2YrV7WzabRL2jDpcO0khKrCVJLd8M1Mv/jqJy/+TqATXdwmFtl8kUSkIM5UHqkhgpPCLJVQkQsTr4/vPKL74x3UwtZmwVAQiwJcO5y6Z7f/0ffbO7SVbpcpbxAF22w+lpz5XSUkxTF1/LNSIwK7EuCvz1DTCQNfWLimj4+EVYW6W/y+BZLOgr0NngCtDUtsssKOCIIC2Ddqia+o8g40v+0xbYJDLglQS0xR0bPaZOtfEc6F1vUuy1mCwP8CTipo6wUB/QKJGIRUk6w1a17nUT7TUkIqqut4VXd+If81dkl01eTCKQQhUAcyAC7qL/O8+2vRoh1gOE3yLldInY0e1a4pQOmUmFNG+6ATl63ulrRMNpd2tfL1LCAlUCO3YElGGlAhVVEZxHy6ph8vc134Uq1R5+zHaZzqcaOQ959y109Y91PESPevuZ/PTN76m5exohmh6IpFEE4mGOSTqZ5FomEOyfvZOGxtAtmctue415HrW0d/6DG6+l+JQB9J3dngd8bpZTNn3LNKTFhNJTtgp4/KdHI//9FikXxqetis7Y26Ld6YIL/OTF7sv/NrvX7imp36eTt1Q/UgmIzas4VPvncI3PzyBCfSh/AzKDhCAj832VKNSUPIdwqaJgYFrGISKQxR/exOPf/FKwm6W2lIR/4xPseCX/4O6+S6eOe8kInNqWXjDHxGL30POski6/TzUMJE965L093lMfPYBSjMXUfrQ6eRf+BPCirF5i89B3RtQRgarYw0rDziQUEc3jd0bSCamUwpLItvIa5eOizAVXT/5EW0/+Rn9jsfkc05l+nmfQKSmYwgbS/rac+xVUEoiRIDEwMUkEgT0mA43Pij4yt3PISfNRoVcDJlHCpslQSfnHHPArM/OFetf35GrUuXtyd48bYeYMAAqBpAo54Zv7eetf1OjcSjmx7qkbB0NHynwtMqvuehum4NdOge6forBYI8kmoCBPoURUkTiAregKBQkySYY6NSR7ym7G8hA0d+j8BxJukHQusEHJclMNEikteDd+LJLfbNBsSTJ9gUYEUXjJIPWDS6ONOknjcK7J9McuWRaR+6fz7DPqwpwBeJ5+LgS3Cz0xiFE2WlFgONA/RwIpEAoyLXoiwE30K9baJ90r7wPTIS+EadXHqDUAfvBP17XwatS5W3KsqsXKsMMI6yx6iNeO4PFp/1iu8t2rb6X1fdeTuC9aj1yHqVOEz3dDx5zTee2ulJPADoqT3akCeJ4bH74vUw5+GGdv/YamTp1Kps3j+kYOq4OvewyrAMjM+O+EV8qFEu3t04hTFLNC1l06quXoz12/dHIYOz1feDksAKv/sj/WNX76luwc3lHi/AK33iw9dmrn+lfLGyTvGljqAgxV1HoauffF9TyzTNnEVEGYc/VJf/b+9yUP5OuqDga6CLPHAaxQBIYDgxtwDInM5CIIx54hjUfOISmYkAXUfbJdlGMR4gEIFtWsGrOQroScRZ0ttEURHBDgkcbUsye2IByPVa25piwZF9eaP0H+wmbmgNOo+7m/wbTwlSB/nUbh34kNb6BMhV54ZHwLVAG0gBDAia4hk9ouxurCQCTAFQJKeL87+Mb+Y8/1pCd2UfazzNEEhMP/H5+fcyS007b3Ro/ma1KlX8RDmDzsUpwx7QFhtW2WqLK8rRywqyIcAywTIUcJV8rziZq1LyjRbgOBmjbPcsC35fDzihT5pvk+iXK1OkokSjE0oLODp+GaQZdm3SedCIDjg+xuGKgT2KFFaWcwkNiGIpIHLxA0jjFpGW9x8QZJoN9AbGMomWdS6rGYKDPY8Ism6DcLCccBrcUrHYDdYXd6P6lpeX4gcpmPA1pK8ytBBwVBDrSHfj6z7R0tDtSB64jCAYVoTqwYoL8RoVXvpNglgW4hHJXYUVJP1co/vtguGAXHMoqVd5yRkfCl3zsJpJN88e83vHibbQ8/StKg9v08W5XqKtVtPTL939hfCvE18jwePbdd1+eeuqp17TwxnvnMH32EMzofPWZR/EK5xUfthsT3SHuuXqPfaTibITYpgF73axDmX3ol7eKoveuf5iX/vwl4K2JgsO/iAgHeEKp1HUPDaz/01Mb6oqReu3VFbII+QZeywBHzQ1zxWmzWBTzsFUYDI/AcDEJlz+OOsqksBFKWwtIAYbSMtwT2rtXKDDRuZuGBCwffIXEh6AEVgoMAyVABALvkTt5/JhzeF+uFdcOsFQI08nx4sWX0Pt/tzJpoB/Xk3ROm8ycb19C40fPBhUQVgJpiDFNPcYQKDB9lLIJhM4JtVGIQCBNHZczpBhrEKNKEETALBEoA1NIEBaBCuj2ba5+sMD1dz+EaN6XfLiFMM04doQpg2v55H5THvnmEZMO2cWHsUqVtxUH0Pq95lmc37lOCRhJJwGFbetIuVdSlLIVa0HKj5XziZ5WuZTWjXn0dA9INUB/tyIcU3i+YsIsfW4Z6pfkhiS2oSPt4RSYEd1oSJjQuyVASaW7AitFphl6OiQSiTQU8QQIW2FakM9LSo5EyYCaiQaBp1BCUiwEDAz65ZGVbVSQBOU889opMea23cs11hXSExgC3Z5eGNppJdDBd0wDkjNBSUGQh2ynIhwF6QiEhEBp5xefckqK0BcjAWAo7tkfjtmVx7BKlbeaO66YO8m2w6/SKUe1KNTnj/vq8j+/OaPCZZQI3m5UXI4NrG/82yKmzx5CThl9M1xgWLFxF8/n8yQSidGTrgS+9ppH/DpYdvUeNyolPiIE4w+uTFWE7yRuUcq8fVlr9ncv9EWNcBNu1APZCjRgdg4xzQu44vRGjps7lYwPKqx/VAP0T1B4J45FeQohsqAspB0dI6j7gRgeYVydL0mEkjBJbHt1bxifkUqrUCBxDINH24ssvXUF/+iNQvMUMHww+onkQ5SCDr65pOb+rx8xZ+terlWqvIs4kM13KTguFIFkRiAM3YAnUSfI9UjsKBSziqFyd2kxLGo1o+0KKwWaOiNSMW2hyboXfQxLgQnSV3gBYCrsEHhFBZbEikLgKewYOEWFYShKDigpSdQJ+roDFAozrIjEFOG0INsfYNn6BqDvBRhRQbbPRyHJNJi0bnCGLQUVCocQ08U6Lg1/l4WsJBeUbQzLojvaAE5fOVe+3HUnOUu7rHhZUAE4/eWGP46++DCEGNNxFMBHPbK/onpRX+VdQ8UvHACljj926Ut3vrUjArQz1LcqT3p7e6mtrR13xo33ziGedGloKrFpXRLLknieyaRpWeza/wf1V4+73AEHHMATTzwxetJbrjsfuGZuvRuEf6TgZAAZLUbe/4W1O56kvhN5y3fGruKy5SrU1tn/7G+f79s9H4pjVPxnRQmjlCDes4YPzk7w32cuJG4KLYa9IiqU2Wlm9XkUMSXJC5PEK2zLle8jyvaD0ijHoZTcZnOcN4qUEkN6OJbHEAm+dlsvf3pqJV2ZCZiJKLbKIhF4WNTks5xx6p43/fdM8xO7ZDBVqrxDOXFy6625IXWyiRbjva1S53b3BsSTArcEoSjkh/3DRyLklbzxUDkSHjDSoKdhmqBzU0DDVAO37IZSKikG+hSNzYJQFDat9ambLOhuDahpFpRyCmErDBsGewN8X4vpZCP0dwckMlAoSGqadF54KR+QmWDQ0+lRKgQkMoKePp8iEeawis/xIw4wn6ZQ7qQpg/K4LRDlKIWwwIzqDp0AgdSC3LIg1gilHgiloNijt9Uf3kYtyH34bQeccSplW/QqVaq8HRiOGEycOJG2trZxZ8q2/pbelV9jyowcW9piTJqa325Kyjha6l9Wc75e3hU75AfLWpZ9bY17TDawEChsFVAKRcEowmA9dv/LnLU4xpdOXMBuYbHTRLgKwDMhFPj4poE1WoXrqiRUubvdcDh+fB//N4SUklKpxPee6eW6O7vpTs+AurUg68CLEQ1yFMMW88I+1x0z5YRjJkf+svNHUaXKvwanoExnYuv1fe2cbaEQpvYYl1LR3wVKKCZMNzAN6NwgUVKNcknR6SiV9BSPctKKBQ1ToW19QKpekG4wKBQUdgQ6VvtIpZvfeChiaUEkBgN9AYYN0Zggmw1wiuVEGUt3xwuFtR1hKKIwI4Ludo+mqQa9/YpErUVm7d85x/g5C8RyimUfxUqRJegi9dHhaynBjkJiEuRbyq8HEJg6R9wtaOFuC/DLAh4hMIGCiF7eLgvfqIrvKlXetozJR9lmesqGJjauTTF99pB+PGrNuLO9Qkc9Dey7c4b5r8W7QoRX+NFGdcUND6z70j+yflRYSWzXxbWKEIpgyTBG1kVseJZPHDyPM46cz971PlFlYrggwyUMz6Jk20Skw7D7rwJlhIfbde7KHepT9ihWIFSRyq+mI2KEfco+ag6uKUCGeLRf8vRznXzrDw8z1LCAcHOaolsgKiEgRWBIjKCHRZPS/d89acYxh4ZE1ZWgSpUdRolD2PxJA3G9QpqGUU7TQAvrWALCMX1qyA4opDMixK1RnuFN08pnDVvStilA+bp7ZaZJ4PmSfL/CDEE0Cd29AZaliMQEg4MBBBBNQ6kocfKq3PJd53UnawTxWsGW1oBYc4JUcSPHFX/GfvkHich+AqOcJlN+e6P8HKNi1aqnC3T0OzoB8psh1gRBucW9IcqpLjm9HgHIciGmL8yegoqefDi5h96Uw1GlSpU3yv8BH6s8eeCBBzj00ENHXm0/no3LX6Zpya+I5s4mN5glsefYqPm0adNoaWkZPSkDDO7KQb+TeVeJ8NH8+Mn22y58cO2HVGgerhEgZYlwoChGDExsgrwDnUWmNnic/N5pHDk/wb4NFkmlsEQ541MppFSEDaWrpXY1Et0Fw1AoLFxDV1WUVBeeaGSlo7j9mSFufbaF9RuyqIZmSIXR1g0SzBQoByixu7OJiz54UMdZs8MTd/3Aq1T51+b0eVsWtq1yblEwTwh9bpg2X9CxXtEwGYIAwiFBtluS6x/pnukDk+YLtqwPyEw0KOQkgz0SqRShhCBeB31dkpCl7RB7+wOklCTSglJJUcpLAqUb2AsUPgosm6wfpoH1nJC4if2CB4mX2hFCu5IIygWV5bSTyoWDaepoNwqSU8AsD1KUI95eDvI95Zb23ugi1BFMoJ/4f2cxv3EqQ+O3o6tSpcrbnXGj4oPPTiG9ZJS9YDDApocOY9rhz6GUwjC2slR+12rMHeVdv4Pud9Spv3x48+9+v2oLBasO2w0QtoknA5RdxBITkMUkttNBaKiXFIPsXy85ZOFszjhsJhkBJbSdoa2CXSvGJeQFeAKiwK0vdXHXAyt4tCfDkCsYTDdihMMEMR/D95CWD4FE+C5C+lgM8a2j9v/nhbsbS4QQO9QNr0qVKjvOoWyITN09dMa65e5Pd1tskOuFUBja1kgmzTHoWCOJlLtsmuh8cCMMnqeIpgSBlKQaBN0dEsOEcAJ6ewNMqUjVCbJDEsfX3TEH+xTx+hAqkiDX1sq+4XvZ2/stE/3NJK1BbQUodY66H+gumQKwKlWiZacSs/xcBTrFJD1zlMAOIHAh26aj5KbQolyU0+h0J1AYUJF7hgj9+wkMjX9vukqVKu80diw9Bbjqqqu4+OKLR0+6BTht1wzrX4t3vQgfzR3tKvb00yvyt24cYrVIEUSTKCcg5ocomB6GoUNCUsX0PVdfIAol7GwPUT9PZkKcQ2ZP46OLG5gzVeEgiCpFCMjgYRMQwsHAR42yx8yj8AnhYVHEpiAEngLbU7QNwJ0rPO546p/09hcpqgSlZANEfYyIhRIuMdcgECZSCfxQCKUCIkEJ0yuwe8Lj/71nVnHRnum69wpRfMt2bpUq7zKOZkuccOkz6Tq+KxX0dyrqGgW+p8j2KsJAgMSMCRqmCDpbJIaliCSht1MSBIpMs0lfr0l6WppST4mQs47Z1oNMHvoLM1mNRR6JDkubgKkgGipHtAXYNkhHF05KR4tuqUYSsy0BIVMLcyXATgG+Tj8RQL5XLydEpXi8UlwK3SRvBC48gWzPW7F/q1Spssv5Now0yjnjjDO46aabxsxQLb58Y1R31nb4zbOD3/xLV+nSP7X0U8oJAisEpkHUKYEICMwihinxZBgziOFbcWQowPYVnu9oT263BEUHUbLB117iAkVYWgRBgGEYGDKMNC2UEcJJDkIiAYaNZXkIW+KZRvkecICtigjlEvgZfSsZCGJC3+92SkxJpTh2txo+OCf0+RMaQz98q/dhlSpV4FAesBQz9g1TvDEZG5hdKoSwKDJxRonOjTkmTuzBad9AVG0iyXoyrCVOFhsfSwQEShIR4CgtnE3KnuPl56Ic1Y5FwHMgHIZwRBC4Cisi8LMKWW4S55eFuEHFQlCL64oTCj5Yts5iM8vzRoEcdk8rjZ8M0XbPqTqdvUqVKu8Oxo2KVwX4G6e6w3aQDUpF7lwZfKgj5x39+Kb+T76waiODkQx+OIUybDACMAKskqUNBQQoI6ttyQKIKN2wWaJACTxr5DPtm+XwkgqwAvANiSmAII7uM+cjCPAsQ8/jG1h+GzUqz2HzpzEhPulTe8yMPX/2dPHsW7JzqlSp8pq5lImLLZG9PKyyhxuCMLo2siywxXCTH0Gl4Y8igkChRhV4agRgKX39bhsCJ68IxwTFvCISEgihCJyR/G8YsQ000OkloFNMDG3aVHKJPDFA+j8+QucYk98qVaq8K9kITNvGawcA1fPE66Aqwt8gGzZsiKzOMv3FPvOeZ9qHpvyt16DfF3h2WHt3CRuUIK4Gy84BAikESpRbWyuFb6YQMkAGLiqWBC9LKMgiVRgTRbMVsHj6ZI5NDdwxqzl2QWM43L/ntEz/W7vlVapU2dlczH5zY3SclaDzJEN4DWFFwhfKtsv1kTYjJ20TLcIrQlyho9YJQ2AKhWGAJ/VNsqgJoUpKSnkdYSHcQJAPMPq7jabbOv3YL/6dtcvf9I2uUqXKO4VX9t2qTKvyOvn/QXGjFLsi9TsAAAAASUVORK5CYII="
+                alt="Municipality of Apalit, Philippines and MDRRMO logos" class="logos">
+            <div style="height:46pt"></div>
+            <p style="font-size:10pt;font-weight:bold;font-style:normal">Republic of the Philippines</p>
+            <p style="font-size:10pt;font-weight:bold;font-style:normal">Province of Pampanga</p>
+            <p style="font-size:11pt;font-weight:bold;font-style:normal">MUNICIPALITY OF APALIT</p>
+            <p style="font-size:12pt;font-weight:bold;font-style:normal">Municipal Disaster Risk Reduction and
+                Management Office</p>
+            <p style="font-size:10pt;font-weight:normal;font-style:italic">Municipal Hall Compound, San Juan, Apalit,
+                Pampanga</p>
+            <p style="font-size:10pt;font-weight:normal;font-style:normal">Email: r3.pam.mdrrm.apalit@gmail.com</p>
+            <p class="rule" style="font-size:1pt; margin-bottom: 10pt;">&nbsp;</p>
+        </div>
+        <p
+            style="margin:0 0 8pt 0;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt">
+            <span style="font-weight:bold;text-decoration:underline">MEMORANDUM FOR THE CHAIRPERSON, MDRRMC</span></p>
+        <p
+            style="margin:0 0 8pt 0;padding-left:113.4pt;text-indent:-113.4pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt">
+            <span class="tb" style="width:70.9pt">THRU</span><span class="tb" style="width:42.5pt">:</span><span
+                style="font-weight:bold">{!! nl2br(e($sitrep->thru)) !!}</span></p>
+        <p
+            style="margin:0 0 8pt 0;padding-left:113.4pt;text-indent:-113.4pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt">
+            <span class="tb" style="width:70.9pt">FROM</span><span class="tb" style="width:42.5pt">:</span><span
+                style="font-weight:bold">{!! nl2br(e($sitrep->from_name)) !!}</span></p>
+        <p
+            style="margin:0 0 8pt 0;padding-left:113.4pt;text-indent:-113.4pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt">
+            <span class="tb" style="width:71.4pt">SUBJECT</span><span class="tb" style="width:42pt">:</span><span
+                style="font-weight:bold">Situational Report No. {{ $sitrep->report_no }} Re:
+                {!! nl2br(e($sitrep->subject)) !!}</span></p>
+        <p
+            style="margin:0 0 8pt 0;padding-left:113.4pt;text-indent:-113.4pt;line-height:1.295;text-align:left;border-bottom:0.75pt solid #000000;padding-bottom:1pt;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt">
+            <span class="tb" style="width:70.9pt">DATE</span><span class="tb" style="width:42.5pt">:</span><span
+                style="font-weight:bold">{{ optional($sitrep->as_of)->format('m/d/Y, \a\s \o\f h:i A') }}</span></p>
+        <p
+            style="margin:8pt 0 0 18pt;padding-left:36pt;text-indent:-36pt;background:#bdd6ee;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:36pt;font-weight:bold">I.</span>SITUATION OVERVIEW</p>
+        <p
+            style="margin:0pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">a.</span>Weather Condition</p>
+        <p
+            style="margin:0 0 0 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt">
+            {!! nl2br(e($sitrep->weather_condition)) !!}</p>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->weather_source }}</i></p>
+        <p
+            style="margin:8pt 0 0 18pt;padding-left:36pt;text-indent:-36pt;background:#bdd6ee;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:36pt;font-weight:bold">II.</span>EFFECTS</p>
+        <p
+            style="margin:0pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">a.</span>Flooding Situation</p>
+        {{-- <table style="width:486pt;margin-left:53.75pt;margin-bottom:6pt"> --}}
+        <table style="width:486pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:168pt">
+                <col style="width:180pt">
+                <col style="width:138pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            City/Municipality/Barangay</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Depth of Flooding</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->floods as $flood)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($flood->barangay)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($flood->depth)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($flood->remarks ?? '—')) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="3"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->flood_source ?? 'MDRRMO Site Inspection & Barangay DRRM' }}</i></p>
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">b.</span>Pampanga River Basin Assessment Levels /
+            Condition of Dikes and Creeks</p>
+        <table style="width:486pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:86pt">
+                <col style="width:84pt">
+                <col style="width:145pt">
+                <col style="width:71pt">
+                <col style="width:100pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Station</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Water Level as of {{ optional($sitrep->as_of)->format('h:i A') ?? 'XX:XX AM/NN/PM' }}</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Alert</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Alarm</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Critical</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->stations as $station)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($station->station)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e(number_format((float) $station->water_level, 2) . ' m')) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($station->alert_level !== null ? number_format((float) $station->alert_level, 2) . ' m' : 'N/A')) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($station->alarm_level !== null ? number_format((float) $station->alarm_level, 2) . ' m' : 'N/A')) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($station->critical_level !== null ? number_format((float) $station->critical_level, 2) . ' m' : 'N/A')) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="5"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                No monitoring station data available.</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->station_source ?? 'Barangay DRRM Sulipan' }}</i></p>
+        <p
+            style="margin:6pt 0 0pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">c.</span>Status of Lifelines <span
+                style="font-weight:bold;font-style:italic;font-size:10pt">(Source/s)</span></p>
+        <p
+            style="margin:0pt 0 6pt 99pt;padding-left:18pt;text-indent:-18pt;background:#c5e0b3;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">i.</span>Roads and Bridges</p>
+        <table style="width:450pt;margin-left:89.75pt;margin-bottom:0pt">
+            <colgroup>
+                <col style="width:130pt">
+                <col style="width:160pt">
+                <col style="width:160pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Roads / Bridges</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Situation/Status</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Actions Taken/Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->lifelines->where('category', 'road') as $lifeline)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($lifeline->name)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($lifeline->status)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($lifeline->remarks)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="3"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0pt 0 6pt 99pt;padding-left:18pt;text-indent:-18pt;background:#c5e0b3;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-we

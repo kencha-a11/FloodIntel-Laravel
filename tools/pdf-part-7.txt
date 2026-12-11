@@ -1,0 +1,422 @@
+                      {!! nl2br(e($population->affected_families)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($population->affected_individuals)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="4"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->population_source ?? 'MSWD/BDRRMC' }}</i></p>
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">f.</span>Casualties (Dead / Injured)</p>
+        <table style="width:486pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:80pt">
+                <col style="width:95pt">
+                <col style="width:50pt">
+                <col style="width:40pt">
+                <col style="width:105pt">
+                <col style="width:116pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            City/ Municipality/ Barangay</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Name</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Gender</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Age</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Address</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Cause / Date / Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->casualties as $casualty)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->barangay)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->name)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->gender)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->age)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->address)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($casualty->cause_date_remark)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="6"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->casualty_source ?? '' }}</i></p>
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">g.</span>Damaged Houses</p>
+        <table style="width:396pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:132pt">
+                <col style="width:132pt">
+                <col style="width:132pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Barangay</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            No. of Partially Damaged</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            No. of Totally Damaged</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->houses as $house)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($house->barangay)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($house->partially_damaged)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($house->totally_damaged)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="3"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->house_source ?? 'M/BDRRMO' }}</i></p>
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">h.</span>Cost of Damages</p>
+        <table style="width:486pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:179pt">
+                <col style="width:123pt">
+                <col style="width:184pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Damaged</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Cost of Damages</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@foreach(\App\Models\DamageCost::CATEGORIES as $category)
+                @php($dc = $sitrep->damageCosts->firstWhere('category', $category))
+                <tr style="page-break-inside:avoid">
+                    <td style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt">
+                        @if(in_array($category, ['Crops', 'Livestock', 'HVCC', 'Fisheries', 'Other Agricultural Facilities / Equipment']))
+                            <p
+                                style="margin:0 0 0 18pt;padding-left:18pt;text-indent:-18pt;line-height:1.2;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                        <span class="lb" style="min-width:18pt">-</span>{{ $category }}</p>@else<p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {{ $category }}</p>@endif
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:right;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {{ is_numeric(optional($dc)->amount) ? number_format($dc->amount, 2) : (optional($dc)->amount ?? 0) }}
+                        </p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e(optional($dc)->remarks)) !!}</p>
+                    </td>
+                </tr>
+                @endforeach
+            </tbody>
+        </table>
+        <p
+            style="margin:0 0 10pt 72pt;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:10pt;font-weight:bold">
+            <i>Source</i>/<i>s: {{ $sitrep->damage_source ?? 'DA Office' }}</i></p>
+    </section>
+    <section class="sheet">
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">i.</span>Other Incidents/Activities Monitored</p>
+        <table style="width:396pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:132pt">
+                <col style="width:132pt">
+                <col style="width:132pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Incident / Activity</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Status</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->incidents as $incident)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($incident->incident)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($incident->status)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($incident->remarks)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="3"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:6pt 0 6pt 54pt;padding-left:18pt;text-indent:-18pt;background:#a8d08d;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:18pt;font-weight:bold">j.</span>Cost/Kind of Assistance Extended</p>
+        <table style="width:396pt;margin-left:53.75pt;margin-bottom:6pt">
+            <colgroup>
+                <col style="width:132pt">
+                <col style="width:132pt">
+                <col style="width:132pt">
+            </colgroup>
+            <thead style="display:table-header-group">
+                <tr>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Agency / Office</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Cost/Kind of Assistance</p>
+                    </td>
+                    <td
+                        style="vertical-align:middle;border:0.5pt solid #000000;padding:4pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold">
+                            Remarks</p>
+                    </td>
+                </tr>
+            </thead>
+            <tbody>@forelse($sitrep->assistances as $assistance)
+                <tr style="page-break-inside:avoid">
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($assistance->agency)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($assistance->kind_of_assistance)) !!}</p>
+                    </td>
+                    <td
+                        style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                        <p
+                            style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:left;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                            {!! nl2br(e($assistance->remarks)) !!}</p>
+                    </td>
+                </tr>
+            @empty
+                    <tr>
+                        <td colspan="3"
+                            style="vertical-align:top;border:0.5pt solid #000000;padding:0pt 5.4pt 0pt 5.4pt;overflow-wrap:break-word;word-break:break-word">
+                            <p
+                                style="margin-top:0pt;margin-bottom:8pt;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                                &mdash;</p>
+                        </td>
+                    </tr>
+                @endforelse
+            </tbody>
+        </table>
+        <p
+            style="margin:8pt 0 0 18pt;padding-left:36pt;text-indent:-36pt;background:#bdd6ee;line-height:1.295;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            <span class="lb" style="min-width:36pt;font-weight:bold">III.</span>ACTIONS TAKEN</p>
+        @foreach($sitrep->actions as $i => $action)
+            <div style="page-break-inside:avoid">
+                <p
+                    style="margin:0 0 0 54pt;padding-left:36pt;text-indent:-36pt;line-height:1.2;text-align:justify;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                    <span class="lb" style="min-width:36pt;font-weight:bold">{{ $i + 1 }}.</span></p>
+                <p
+                    style="margin:0 0 6pt 72pt;line-height:1.2;text-align:justify;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt">
+                    {!! nl2br(e($action->description)) !!}</p>
+            </div>
+        @endforeach
+        <p
+            style="margin:24pt 0 0 0;line-height:1.2;text-align:justify;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:11pt;font-weight:bold;page-break-after:avoid">
+            For the information of the Chairperson, MDRRMC, Municipal Administrator and MDRRMC Members</p>
+        <div style="page-break-inside:avoid">
+            <p
+                style="margin:36pt 0 8pt 0;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-size:12pt;font-weight:bold">
+                {!! nl2br(e($sitrep->from_name)) !!}</p>
+            <p
+                style="margin:0;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-style:italic">
+                {!! nl2br(e($sitrep->from_title)) !!}</p>
+        </div>
+    </section>
+    <section class="sheet wide">
+        <p
+            style="margin:0 0 8pt 0;line-height:1.295;text-align:center;font-family:'Century Gothic','CenturyGothic','Questrial','URW Gothic','Avant Garde',sans-serif;font-weight:bold">
+            ATTACH PICTURES IF APPLICABLE</p>
+    </section>
+</body>
+
+</html>

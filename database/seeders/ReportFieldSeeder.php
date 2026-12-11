@@ -264,7 +264,7 @@ class ReportFieldSeeder extends Seeder
                             ? json_encode($field['validation_rules'])
                             : null,
                         'unit' => $field['unit'] ?? null,
-                        'is_required' => $field['is_required'],
+                        'is_required' => $field['is_required'] ?? false,
                         'is_active' => true,
                         'sort_order' => $index + 1,
                         'updated_at' => now(),

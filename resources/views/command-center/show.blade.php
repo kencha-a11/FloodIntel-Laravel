@@ -373,29 +373,54 @@
 
 
         <!-- Photos -->
-        <div class="panel">
-            <h2>Uploaded Photos</h2>
+<div class="panel">
+    <h2>Uploaded Photos</h2>
 
-            @if($fieldReport->photos->count() > 0)
+    @if($fieldReport->photos->isNotEmpty())
 
-                <div class="photo-grid">
-                    @foreach($fieldReport->photos as $photo)
-                        <div>
-                            <a href="{{ asset('storage/' . $photo->file_path) }}" target="_blank" rel="noopener noreferrer">
-                                <img src="{{ asset('storage/' . $photo->file_path) }}" alt="Field report photo">
-                            </a>
-                        </div>
-                    @endforeach
-                </div>
+        <div class="photo-grid">
 
-            @else
-                <p class="muted">No photos uploaded.</p>
-            @endif
+            @foreach($fieldReport->photos as $photo)
+
+                @if($photo->photo_url)
+
+                    <div class="photo-item">
+
+                        <a href="{{ $photo->photo_url }}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img
+                                src="{{ $photo->photo_url }}"
+                                alt="Field report photo"
+                                loading="lazy"
+                            >
+
+                        </a>
+
+                    </div>
+
+                @else
+
+                    <div class="photo-item">
+                        <p class="muted">
+                            Image unavailable:
+                            {{ $photo->original_filename ?? $photo->file_path }}
+                        </p>
+                    </div>
+
+                @endif
+
+            @endforeach
+
         </div>
 
-        <!-- Review History -->
-        <div class="panel">
-            <h2>Review History</h2>
+    @else
+
+        <p class="muted">No photos uploaded.</p>
+
+    @endif
+</div>
 
             @forelse($fieldReport->reviews->sortByDesc('reviewed_at') as $review)
                 <div class="history-item">

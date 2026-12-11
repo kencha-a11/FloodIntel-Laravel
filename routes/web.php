@@ -93,3 +93,10 @@ Route::get('/map', [MapController::class, 'index'])->name('map.index');
 use App\Http\Controllers\WeatherDashboardController;
 Route::get('/weather-history', [WeatherDashboardController::class, 'index'])
     ->name('weather-history.index');
+
+
+
+
+
+
+

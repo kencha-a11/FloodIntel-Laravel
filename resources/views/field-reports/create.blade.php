@@ -119,25 +119,26 @@
             <div class="section">
                 <h2>Report Information</h2>
 
-<div class="form-group">
-    <label for="barangay_search">
-        Barangay <span class="required">*</span>
-    </label>
+                <div class="form-group">
+                    <label for="barangay">
+                        Barangay <span class="required">*</span>
+                    </label>
 
-    <input type="text" id="barangay_search" list="barangay_options" value="{{ old('barangay') }}"
-        placeholder="Search Apalit barangay..." autocomplete="off" required>
+                    <select name="barangay" id="barangay" required>
+                        <option value="">-- Select Barangay --</option>
 
-    <datalist id="barangay_options">
-        @foreach ($locations as $location)
-            <option value="{{ $location->barangay }}" data-id="{{ $location->id }}">
-        @endforeach
-    </datalist>
+                        @foreach ($locations as $location)
+                            <option value="{{ $location->barangay }}"
+                                @selected(old('barangay') == $location->barangay)>
+                                {{ $location->barangay }}
+                            </option>
+                        @endforeach
+                    </select>
 
-    <input type="hidden" name="barangay" id="barangay" value="{{ old('barangay') }}">
+                    <small>Select one of the 12 official barangays of Apalit.</small>
 
-    <small>Select one of the 12 official barangays of Apalit.</small>
-    <p id="barangayStatus" class="location-status"></p>
-</div>
+                    <p id="barangayStatus" class="location-status"></p>
+                </div>
 
 
                 <div class="form-group">
@@ -202,7 +203,8 @@
 
                         @elseif ($field->input_type === 'select')
 
-                            <select id="field_{{ $field->field_key }}" name="{{ $fieldName }}" @required($field->is_required)>
+                            <select id="field_{{ $field->field_key }}" name="{{ $fieldName }}" @required($field->is_required)
+                                >
                                 <option value="">Select an option</option>
 
                                 @foreach ($options as $option)
@@ -229,46 +231,46 @@
                 @endforeach
             </div>
 
-<div class="section">
-    <h2>GPS Location</h2>
+            <div class="section">
+                <h2>GPS Location</h2>
 
-    <p>
-        Capture the current location of the field reporter.
-        Allow location access when your browser asks for permission.
-    </p>
+                <p>
+                    Capture the current location of the field reporter.
+                    Allow location access when your browser asks for permission.
+                </p>
 
-    <div class="form-group">
-        <label for="latitude">Latitude</label>
-        <input type="number" step="any" id="latitude" name="latitude" value="{{ old('latitude') }}" required>
-    </div>
+                <div class="form-group">
+                    <label for="latitude">Latitude</label>
+                    <input type="number" step="any" id="latitude" name="latitude" value="{{ old('latitude') }}" required>
+                </div>
 
-    <div class="form-group">
-        <label for="longitude">Longitude</label>
-        <input type="number" step="any" id="longitude" name="longitude" value="{{ old('longitude') }}" required>
-    </div>
+                <div class="form-group">
+                    <label for="longitude">Longitude</label>
+                    <input type="number" step="any" id="longitude" name="longitude" value="{{ old('longitude') }}" required>
+                </div>
 
-    <input
-        type="hidden"
-        name="gps_accuracy_m"
-        id="gps_accuracy_m"
-        value="{{ old('gps_accuracy_m') }}"
-    >
+                <input
+                    type="hidden"
+                    name="gps_accuracy_m"
+                    id="gps_accuracy_m"
+                    value="{{ old('gps_accuracy_m') }}"
+                >
 
-    <button type="button" class="btn btn-secondary" id="captureGpsButton" onclick="captureLocation()">
-        Capture My GPS Location
-    </button>
+                <button type="button" class="btn btn-secondary" id="captureGpsButton" onclick="captureLocation()">
+                    Capture My GPS Location
+                </button>
 
-    <p id="locationStatus" class="location-status"></p>
+                <p id="locationStatus" class="location-status"></p>
 
-    <div id="detectedLocation" style="display:none; margin-top:15px;">
-        <strong>Detected Address</strong>
-        <p id="detectedAddress"></p>
+                <div id="detectedLocation" style="display:none; margin-top:15px;">
+                    <strong>Detected Address</strong>
+                    <p id="detectedAddress"></p>
 
-        <button type="button" class="btn" onclick="useDetectedBarangay()">
-            Use Detected Barangay
-        </button>
-    </div>
-</div>
+                    <button type="button" class="btn" onclick="useDetectedBarangay()">
+                        Use Detected Barangay
+                    </button>
+                </div>
+            </div>
 
 
             <div class="section">
@@ -320,27 +322,18 @@
             observedAt.value = now.toISOString().slice(0, 16);
         }
 
-        // Keep the visible search field and submitted barangay synchronized.
-        const barangaySearch = document.getElementById('barangay_search');
+        // Barangay dropdown handling
         const barangayInput = document.getElementById('barangay');
         const barangayStatus = document.getElementById('barangayStatus');
 
         let detectedBarangay = null;
 
-        barangaySearch.addEventListener('input', function () {
-            const selected = Array.from(
-                document.querySelectorAll('#barangay_options option')
-            ).find(option => option.value.toLowerCase() === this.value.trim().toLowerCase());
-
-            if (selected) {
-                barangayInput.value = selected.value;
+        barangayInput.addEventListener('change', function () {
+            if (this.value) {
                 barangayStatus.textContent = 'Barangay selected.';
                 barangayStatus.style.color = 'green';
             } else {
-                barangayInput.value = '';
-                barangayStatus.textContent =
-                    this.value.trim() ? 'Select a barangay from the prepared list.' : '';
-                barangayStatus.style.color = '#dc2626';
+                barangayStatus.textContent = '';
             }
         });
 
@@ -438,30 +431,42 @@
                 return;
             }
 
-            barangaySearch.value = detectedBarangay;
-            barangayInput.value = detectedBarangay;
+            const matchingOption = Array.from(barangayInput.options)
+                .find(option =>
+                    option.value.toLowerCase() === detectedBarangay.toLowerCase()
+                );
 
-            barangayStatus.textContent =
-                'GPS-suggested barangay selected: ' + detectedBarangay;
-            barangayStatus.style.color = 'green';
+            if (matchingOption) {
+                barangayInput.value = matchingOption.value;
+
+                barangayStatus.textContent =
+                    'GPS-suggested barangay selected: ' + matchingOption.value;
+
+                barangayStatus.style.color = 'green';
+            } else {
+                barangayStatus.textContent =
+                    'Detected barangay is not in the official Apalit list. Please select manually.';
+
+                barangayStatus.style.color = '#dc2626';
+            }
         }
 
         document.querySelector('form').addEventListener('submit', function (event) {
-                if (!barangayInput.value) {
-                    event.preventDefault();
 
-                    barangayStatus.textContent =
-                        'Please select a barangay from the prepared Apalit list.';
+            if (!barangayInput.value) {
+                event.preventDefault();
 
-                    barangayStatus.style.color = '#dc2626';
-                    barangaySearch.focus();
-                }
-            });
+                barangayStatus.textContent =
+                    'Please select a barangay from the prepared Apalit list.';
 
-            // Validate and synchronize the old barangay value on page load.
-                barangaySearch.dispatchEvent(new Event('input'));
+                barangayStatus.style.color = '#dc2626';
+
+                barangayInput.focus();
+            }
+
+        });
+
     </script>
-
 </body>
 
 </html>

@@ -157,8 +157,17 @@
 
             @forelse ($fieldReport->photos as $photo)
 
-                <a href="{{ asset('storage/' . $photo->file_path) }}" target="_blank" rel="noopener">
-                    <img class="photo" src="{{ asset('storage/' . $photo->file_path) }}" alt="Field report evidence">
+                <a
+                    href="{{ $photo->photo_url }}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <img
+                        class="photo"
+                        src="{{ $photo->photo_url }}"
+                        alt="Field report evidence"
+                        loading="lazy"
+                    >
                 </a>
 
             @empty

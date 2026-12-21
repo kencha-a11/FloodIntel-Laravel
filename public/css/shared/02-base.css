@@ -1,0 +1,163 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fi-font);
+    background: var(--fi-bg);
+    color: var(--fi-text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--fi-text);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+p {
+    margin-top: 0;
+}
+
+a {
+    color: var(--fi-primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--fi-primary-hover);
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.fi-page {
+    width: 100%;
+    max-width: var(--fi-content-max);
+    margin: 0 auto;
+    padding: var(--fi-space-6);
+}
+
+.fi-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: var(--fi-space-4);
+    margin-bottom: var(--fi-space-6);
+}
+
+.fi-page-title {
+    margin: 0;
+}
+
+.fi-page-description {
+    margin: 6px 0 0;
+    color: var(--fi-text-muted);
+}
+
+.fi-section {
+    margin-bottom: var(--fi-space-6);
+}
+
+.fi-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--fi-space-3);
+    margin-bottom: var(--fi-space-4);
+}
+
+.fi-section-header h2,
+.fi-section-header h3 {
+    margin: 0;
+}
+
+.fi-grid {
+    display: grid;
+    gap: var(--fi-space-4);
+}
+
+.fi-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.fi-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.fi-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.fi-muted {
+    color: var(--fi-text-muted);
+}
+
+.fi-divider {
+    border: 0;
+    border-top: 1px solid var(--fi-border);
+    margin: var(--fi-space-5) 0;
+}
+
+@media (max-width: 1100px) {
+    .fi-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fi-grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .fi-page {
+        padding: var(--fi-space-4);
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .fi-grid-2,
+    .fi-grid-3,
+    .fi-grid-4 {
+        grid-template-columns: 1fr;
+    }
+}

@@ -22,6 +22,14 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
+        // BDRRMO Officer test user
+        User::create([
+            'name' => 'BDRRMO Officer',
+            'email' => 'bdrrmo@example.com',
+            'password' => bcrypt('password'),
+            'role' => 'bdrrmo_officer',
+        ]);
+
         $this->call([
             ReportTypeSeeder::class,
             ReportFieldSeeder::class,

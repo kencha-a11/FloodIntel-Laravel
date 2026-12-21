@@ -1,0 +1,203 @@
+/* =========================================================
+   ACCESSIBILITY AND REDUCED MOTION
+========================================================= */
+
+[disabled],
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE LAYOUT
+========================================================= */
+
+@media (max-width: 1200px) {
+    .fi-statistics {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .fi-content {
+        padding: 24px;
+    }
+
+    .fi-header {
+        padding-inline: 24px;
+    }
+}
+
+@media (max-width: 900px) {
+    .fi-sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: min(var(--fi-sidebar-width), 86vw);
+        transform: translateX(-105%);
+        visibility: hidden;
+        transition: transform 220ms ease, visibility 220ms ease;
+        box-shadow: 10px 0 35px rgb(0 0 0 / 18%);
+    }
+
+    .fi-sidebar.fi-sidebar-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .fi-main {
+        margin-left: 0;
+    }
+
+    .fi-menu-toggle {
+        display: inline-grid;
+        flex: 0 0 38px;
+        place-items: center;
+    }
+
+    .fi-header {
+        min-height: 72px;
+        padding: 12px 18px;
+    }
+
+    .fi-content {
+        padding: 20px 18px;
+    }
+
+    .fi-content-full {
+        padding: 0;
+    }
+
+    .fi-two-column {
+        grid-template-columns: 1fr;
+    }
+
+    .fi-map-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fi-map-page {
+        min-height: calc(100vh - 130px);
+    }
+}
+
+@media (max-width: 650px) {
+    .fi-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .fi-header-right {
+        gap: 8px;
+    }
+
+    .fi-system-status {
+        display: none;
+    }
+
+    .fi-page-heading h1,
+    .fi-header h1 {
+        font-size: 18px;
+    }
+
+    .fi-page-heading p,
+    .fi-header p {
+        max-width: 230px;
+        font-size: 11px;
+    }
+
+    .fi-user-details {
+        display: none;
+    }
+
+    .fi-content {
+        padding: 16px 12px;
+    }
+
+    .fi-statistics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    .fi-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fi-stat-card {
+        padding: 15px;
+    }
+
+    .fi-stat-number,
+    .fi-stat-value {
+        font-size: 24px;
+    }
+
+    .fi-panel,
+    .fi-card {
+        padding: 16px;
+    }
+
+    .fi-card-header,
+    .fi-panel-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fi-filter-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .fi-filter-form .fi-input {
+        min-width: 0;
+    }
+
+    .fi-form-grid,
+    .fi-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .fi-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .fi-form-actions .fi-btn,
+    .fi-form-actions .fi-button {
+        width: 100%;
+    }
+
+    .fi-map-toolbar {
+        padding: 12px;
+    }
+
+    .fi-map-legend {
+        left: 10px;
+        bottom: 12px;
+        padding: 11px;
+    }
+
+    .fi-footer {
+        flex-direction: column;
+        padding: 15px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .fi-statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .fi-header {
+        padding-inline: 10px;
+    }
+}

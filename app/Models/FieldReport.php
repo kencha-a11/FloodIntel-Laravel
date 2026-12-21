@@ -4,8 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
-use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class FieldReport extends Model
 {
@@ -13,12 +13,14 @@ class FieldReport extends Model
         'client_uuid',
         'report_type_id',
         'reporter_id',
+        'reporter_barangay',
         'barangay',
         'location_name',
         'location_description',
         'latitude',
         'longitude',
         'gps_accuracy_m',
+        'general_area',
         'water_depth_m',
         'alert_level',
         'affected_families',
@@ -26,6 +28,7 @@ class FieldReport extends Model
         'water_condition',
         'remarks',
         'status',
+        'bdrrmo_status',
         'observed_at',
         'submitted_at',
         'is_offline_submission',
@@ -84,6 +87,21 @@ class FieldReport extends Model
         return $this->belongsToMany(
             Sitrep::class,
             'sitrep_field_reports'
+        )->withTimestamps();
+    }
+
+    public function bdrrmoReviews(): HasMany
+    {
+        return $this->hasMany(BdrrmoReportReview::class);
+    }
+
+    public function bdrrmoSitreps(): BelongsToMany
+    {
+        return $this->belongsToMany(
+            BdrrmoSitrep::class,
+            'bdrrmo_sitrep_field_reports',
+            'field_report_id',
+            'bdrrmo_sitrep_id'
         )->withTimestamps();
     }
 }

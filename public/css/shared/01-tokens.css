@@ -1,0 +1,50 @@
+:root {
+    /* Brand */
+    --fi-primary: #005cf5;
+    --fi-primary-hover: #0046bd;
+    --fi-primary-soft: #eaf1ff;
+
+    /* Semantic colors */
+    --fi-success: #15803d;
+    --fi-success-bg: #dcfce7;
+    --fi-warning: #a16207;
+    --fi-warning-bg: #fef3c7;
+    --fi-danger: #b91c1c;
+    --fi-danger-bg: #fee2e2;
+    --fi-info: #0369a1;
+    --fi-info-bg: #e0f2fe;
+
+    /* Surfaces */
+    --fi-bg: #f4f7fb;
+    --fi-surface: #ffffff;
+    --fi-surface-muted: #f8fafc;
+    --fi-sidebar: #123b63;
+
+    /* Typography */
+    --fi-text: #172033;
+    --fi-text-secondary: #475569;
+    --fi-text-muted: #64748b;
+    --fi-font: "Inter", "Segoe UI", Arial, sans-serif;
+
+    /* Borders and effects */
+    --fi-border: #e2e8f0;
+    --fi-border-strong: #cbd5e1;
+    --fi-radius-sm: 6px;
+    --fi-radius-md: 10px;
+    --fi-radius-lg: 14px;
+    --fi-shadow-sm: 0 1px 3px rgba(15, 23, 42, .06);
+    --fi-shadow-md: 0 4px 12px rgba(15, 23, 42, .08);
+
+    /* Spacing */
+    --fi-space-1: 4px;
+    --fi-space-2: 8px;
+    --fi-space-3: 12px;
+    --fi-space-4: 16px;
+    --fi-space-5: 20px;
+    --fi-space-6: 24px;
+    --fi-space-8: 32px;
+
+    /* Layout */
+    --fi-sidebar-width: 250px;
+    --fi-content-max: 1440px;
+}

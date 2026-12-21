@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Review Report - Command Center</title>
+    <title>Review Report</title>
     <!-- Assuming you are using Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -87,7 +87,7 @@
             <!-- Actions -->
             @if($fieldReport->status === 'pending')
                 <div class="flex space-x-4 border-t pt-6">
-                    <form action="{{ route('command-center.review', $fieldReport) }}" method="POST" class="flex-1">
+                    <form action="{{ route('mdrrmo.review', $fieldReport) }}" method="POST" class="flex-1">
                         @csrf
                         <input type="hidden" name="status" value="verified">
                         <button type="submit"
@@ -96,7 +96,7 @@
                         </button>
                     </form>
 
-                    <form action="{{ route('command-center.review', $fieldReport) }}" method="POST" class="flex-1">
+                    <form action="{{ route('mdrrmo.review', $fieldReport) }}" method="POST" class="flex-1">
                         @csrf
                         <input type="hidden" name="status" value="rejected">
                         <button type="submit"

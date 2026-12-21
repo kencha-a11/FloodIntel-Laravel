@@ -1,9 +1,17 @@
 <?php
 
 use App\Models\Sitrep;
+use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 
 uses(RefreshDatabase::class);
+
+beforeEach(function () {
+    $this->actingAs(User::factory()->create([
+        'role' => 'mdrrmo_officer',
+        'is_active' => true,
+    ]));
+});
 
 it('renders the original monitoring station columns in the SITREP preview', function () {
     $sitrep = Sitrep::factory()->create();

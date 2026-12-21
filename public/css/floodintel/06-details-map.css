@@ -1,0 +1,432 @@
+/* =========================================================
+   DETAIL VIEW
+========================================================= */
+
+.fi-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.fi-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--fi-border);
+}
+
+.fi-detail-label {
+    color: var(--fi-muted);
+    font-size: 12px;
+}
+
+.fi-detail-item strong {
+    overflow-wrap: anywhere;
+    color: var(--fi-text);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+/* =========================================================
+   MAP WORKSPACE
+   Keeps existing Mapbox/map container structure intact.
+========================================================= */
+
+.fi-content-full {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    padding: 0;
+}
+
+.fi-map-page {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 550px;
+}
+
+.fi-map-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 65px;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--fi-border);
+    background: #fff;
+}
+
+.fi-map-toolbar label {
+    margin-right: 8px;
+    color: var(--fi-muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fi-map-toolbar select {
+    min-width: 180px;
+    min-height: 38px;
+    padding: 9px 12px;
+    border: 1px solid var(--fi-border-strong);
+    border-radius: 8px;
+    color: var(--fi-text);
+    background: #fff;
+    font-size: 13px;
+}
+
+.fi-map-count {
+    color: var(--fi-primary);
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.fi-map-container {
+    position: relative;
+    flex: 1;
+    min-height: 450px;
+}
+
+.fi-map-container #flood-map {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.fi-map-container .fi-map-controls {
+    position: absolute;
+    z-index: 5;
+}
+
+.fi-map-legend {
+    position: absolute;
+    z-index: 2;
+    left: 18px;
+    bottom: 25px;
+    padding: 15px 17px;
+    border: 1px solid var(--fi-border);
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: var(--fi-shadow-md);
+}
+
+.fi-map-legend h3 {
+    margin: 0 0 12px;
+    color: var(--fi-text);
+    font-size: 13px;
+}
+
+.fi-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 8px;
+    color: #526578;
+    font-size: 12px;
+}
+
+.fi-legend-color {
+    flex: 0 0 12px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.depth-marker {
+    width: 20px;
+    height: 20px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 7px rgb(0 0 0 / 45%);
+    cursor: pointer;
+}
+
+.map-popup {
+    min-width: 190px;
+    color: #26394b;
+}
+
+.map-popup h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+}
+
+.map-popup p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+/* =========================================================
+   MAP REPORT DETAILS SIDE PANEL
+========================================================= */
+
+.fi-map-report-panel {
+    position: absolute;
+    z-index: 5;
+    top: 14px;
+    right: 14px;
+    bottom: 14px;
+    width: 360px;
+    max-width: calc(100% - 28px);
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid var(--fi-border);
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgb(15 23 42 / 20%);
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(20px);
+    transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+}
+
+.fi-map-report-panel.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.fi-map-panel-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid var(--fi-border);
+    background: #f8fafc;
+}
+
+.fi-map-panel-eyebrow {
+    color: var(--fi-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.fi-map-panel-header h2 {
+    margin: 5px 0 0;
+    color: var(--fi-text);
+    font-size: 19px;
+}
+
+.fi-map-panel-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    border: 1px solid var(--fi-border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--fi-text);
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.fi-map-panel-close:hover {
+    background: #e2e8f0;
+}
+
+.fi-map-panel-content {
+    flex: 1;
+    padding: 18px 20px;
+    overflow-y: auto;
+}
+
+.fi-map-panel-status {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.fi-map-panel-section {
+    margin-bottom: 22px;
+}
+
+.fi-map-panel-section h3 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--fi-border);
+    color: var(--fi-text);
+    font-size: 13px;
+}
+
+.fi-map-detail-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.fi-map-detail-row span {
+    color: var(--fi-muted);
+    font-size: 11px;
+}
+
+.fi-map-detail-row strong {
+    color: var(--fi-text);
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.fi-map-depth-value {
+    color: var(--fi-primary);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.fi-map-depth-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--fi-muted);
+    font-size: 11px;
+}
+
+@media (max-width: 650px) {
+    .fi-map-report-panel {
+        top: 10px;
+        right: 10px;
+        bottom: 10px;
+        width: 330px;
+        max-width: calc(100% - 20px);
+    }
+}
+
+/* =========================================================
+   MDRRMO MAP INTELLIGENCE CONTROLS
+========================================================= */
+
+.fi-map-controls {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 5;
+    width: 300px;
+    max-height: calc(100% - 32px);
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.18);
+    color: #1e293b;
+}
+
+.fi-map-controls-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.fi-map-controls-header h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.fi-map-controls-header button {
+    border: 0;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.fi-map-controls-body {
+    padding: 14px 16px;
+}
+
+.fi-map-controls-body.is-hidden {
+    display: none;
+}
+
+.fi-map-layer-group h3 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.fi-map-layer-group label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 9px 0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.fi-map-layer-group input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    accent-color: #005cf5;
+}
+
+.fi-map-layer-group input[type="range"] {
+    width: 100%;
+    margin: 12px 0;
+    accent-color: #005cf5;
+}
+
+.fi-map-controls-body hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 15px 0;
+}
+
+#elevation-info,
+#simulation-info {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+.fi-map-simulation-warning {
+    padding: 9px 10px;
+    border-radius: 6px;
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    color: #92400e;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.fi-map-clear-simulation {
+    width: 100%;
+    margin-top: 12px;
+    padding: 9px 12px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fi-map-clear-simulation:hover {
+    background: #e2e8f0;
+}
+
+@media (max-width: 768px) {
+    .fi-map-controls {
+        width: 260px;
+        max-height: 55%;
+    }
+}
+

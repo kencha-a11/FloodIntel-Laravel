@@ -61,6 +61,10 @@
             text-decoration: none;
             border-radius: 5px;
         }
+
+        .muted {
+            color: #64748b;
+        }
     </style>
 </head>
 
@@ -89,12 +93,17 @@
             </div>
 
             <div class="item">
-                <span class="label">Barangay</span>
-                {{ $fieldReport->barangay }}
+                <span class="label">General Area</span>
+                {{ $fieldReport->general_area ?? 'Not provided' }}
             </div>
 
             <div class="item">
-                <span class="label">Location Name</span>
+                <span class="label">Barangay</span>
+                {{ $fieldReport->barangay ?? 'Not identified / Not provided' }}
+            </div>
+
+            <div class="item">
+                <span class="label">Location Name / Landmark</span>
                 {{ $fieldReport->location_name ?? 'Not provided' }}
             </div>
 
@@ -105,25 +114,45 @@
 
             <div class="item">
                 <span class="label">Observation Date and Time</span>
-                {{ $fieldReport->observed_at }}
+                {{ $fieldReport->observed_at ?? 'Not provided' }}
             </div>
 
             <div class="item">
                 <span class="label">Submitted At</span>
-                {{ $fieldReport->submitted_at }}
+                {{ $fieldReport->submitted_at ?? 'Not provided' }}
             </div>
         </div>
 
         <div class="section">
             <h3>GPS Coordinates</h3>
 
-            <p>Latitude: {{ $fieldReport->latitude }}</p>
-            <p>Longitude: {{ $fieldReport->longitude }}</p>
+            @if ($fieldReport->latitude !== null && $fieldReport->longitude !== null)
 
-            <a class="btn" target="_blank" rel="noopener"
-                href="https://www.google.com/maps?q={{ $fieldReport->latitude }},{{ $fieldReport->longitude }}">
-                View Location on Map
-            </a>
+                <div class="item">
+                    <span class="label">Latitude</span>
+                    {{ $fieldReport->latitude }}
+                </div>
+
+                <div class="item">
+                    <span class="label">Longitude</span>
+                    {{ $fieldReport->longitude }}
+                </div>
+
+                @if ($fieldReport->gps_accuracy_m !== null)
+                    <div class="item">
+                        <span class="label">GPS Accuracy</span>
+                        {{ $fieldReport->gps_accuracy_m }} meters
+                    </div>
+                @endif
+
+                <a class="btn" target="_blank" rel="noopener"
+                    href="https://www.google.com/maps?q={{ $fieldReport->latitude }},{{ $fieldReport->longitude }}">
+                    View Location on Map
+                </a>
+
+            @else
+                <p class="muted">GPS coordinates were not provided for this report.</p>
+            @endif
         </div>
 
         <div class="section">
@@ -133,15 +162,15 @@
 
                 <div class="item">
                     <span class="label">
-                        {{ $value->field->label ?? 'Report Field' }}
+                        {{ $value->reportField->label ?? 'Report Field' }}
                     </span>
 
                     @php
-    $displayValue = $value->value;
+                        $displayValue = $value->value;
 
-    if (is_array($displayValue) || is_object($displayValue)) {
-        $displayValue = json_encode($displayValue);
-    }
+                        if (is_array($displayValue) || is_object($displayValue)) {
+                            $displayValue = json_encode($displayValue);
+                        }
                     @endphp
 
                     {{ $displayValue ?? 'Not provided' }}
@@ -157,23 +186,51 @@
 
             @forelse ($fieldReport->photos as $photo)
 
-                <a
-                    href="{{ $photo->photo_url }}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        class="photo"
-                        src="{{ $photo->photo_url }}"
-                        alt="Field report evidence"
-                        loading="lazy"
-                    >
+                <a href="{{ $photo->photo_url }}" target="_blank" rel="noopener noreferrer">
+
+                    <img class="photo" src="{{ $photo->photo_url }}" alt="Field report evidence" loading="lazy">
                 </a>
 
             @empty
                 <p>No photos uploaded.</p>
             @endforelse
         </div>
+
+        @if (
+            auth()->user()->role === 'field_reporter' &&
+            $fieldReport->reporter_id === auth()->id() &&
+            ! in_array(
+                $fieldReport->bdrrmo_status,
+                ['accepted', 'approved', 'in_sitrep'],
+                true
+            )
+        )
+            <a href="{{ route('field-reports.edit', $fieldReport->id) }}"
+               class="btn btn-warning">
+                Edit Report
+            </a>
+
+            <form action="{{ route('field-reports.destroy', $fieldReport->id) }}"
+                  method="POST"
+                  class="d-inline"
+                  onsubmit="return confirm('Are you sure you want to delete this field report?')">
+                @csrf
+                @method('DELETE')
+
+                <button type="submit" class="btn btn-danger">
+                    Delete Report
+                </button>
+            </form>
+        @endif
+
+        <div class="section">
+            <h3>Additional Remarks</h3>
+            {{ $fieldReport->remarks ?? 'No additional remarks.' }}
+        </div>
+
+    </div>
+</body>
+</html>
 
         <div class="section">
             <h3>Additional Remarks</h3>

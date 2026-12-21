@@ -7,6 +7,7 @@ use App\Models\User;
 use Database\Seeders\ReportFieldSeeder;
 use Database\Seeders\ReportTypeSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Str;
 
 uses(RefreshDatabase::class);
 
@@ -21,6 +22,12 @@ beforeEach(function () {
         'barangay' => 'San Juan',
         'is_active' => true,
     ]);
+
+    $this->actingAs(User::factory()->create([
+        'role' => 'field_reporter',
+        'is_active' => true,
+        'barangay' => 'San Juan',
+    ]));
 });
 
 function reportTypePayload(ReportType $reportType): array
@@ -29,6 +36,7 @@ function reportTypePayload(ReportType $reportType): array
         'client_uuid' => (string) Str::uuid(),
         'report_type_id' => $reportType->id,
         'barangay' => 'San Juan',
+        'general_area' => 'San Juan flood-affected area',
         'latitude' => 15.0,
         'longitude' => 120.0,
         'gps_accuracy_m' => 12.5,
@@ -41,10 +49,15 @@ function reportTypePayload(ReportType $reportType): array
     ];
 }
 
-it('lists the active field report types', function () {
+it('displays the field reporter dashboard and flood situation form', function () {
     $response = $this->get(route('field-reports.index'));
 
-    $response->assertOk()->assertSee('Water Level Monitoring');
+    $response->assertOk()
+        ->assertSee('Field Reporter Dashboard')
+        ->assertSee('New Report')
+        ->assertSee('Flood Situation Report')
+        ->assertSee('Create Report')
+        ;
 });
 
 it('renders the form for a report type', function () {
@@ -54,12 +67,10 @@ it('renders the form for a report type', function () {
         ->assertOk()
         ->assertSee('Observed Water Level')
         ->assertSee('id="gps_accuracy_m"', false)
-        ->assertSee('position.coords.accuracy');
+        ->assertSee('js/field-reports/create.js');
 });
 
 it('stores a field report with its dynamic values', function () {
-    $this->actingAs(User::factory()->create());
-
     $reportType = ReportType::where('slug', 'water-level-monitoring')->firstOrFail();
 
     $this->post(route('field-reports.store'), reportTypePayload($reportType))
@@ -84,8 +95,6 @@ it('stores a field report with its dynamic values', function () {
 });
 
 it('renders the submitted dynamic values on the report page', function () {
-    $this->actingAs(User::factory()->create());
-
     $reportType = ReportType::where('slug', 'water-level-monitoring')->firstOrFail();
 
     $this->post(route('field-reports.store'), reportTypePayload($reportType));
@@ -100,8 +109,6 @@ it('renders the submitted dynamic values on the report page', function () {
 });
 
 it('rejects a non-numeric GPS accuracy value', function () {
-    $this->actingAs(User::factory()->create());
-
     $reportType = ReportType::where('slug', 'water-level-monitoring')->firstOrFail();
     $payload = reportTypePayload($reportType);
     $payload['gps_accuracy_m'] = 'not-a-number';
@@ -113,3 +120,4 @@ it('rejects a non-numeric GPS accuracy value', function () {
 
     expect(FieldReport::count())->toBe(0);
 });
+

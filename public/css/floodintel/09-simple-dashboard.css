@@ -1,0 +1,394 @@
+/* =========================================================
+   FLOODINTEL - SIMPLE MDRRMO DASHBOARD
+========================================================= */
+
+.fi-simple-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    color: #263b4b;
+}
+
+/* Page heading */
+
+.fi-simple-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.fi-simple-heading h2 {
+    margin: 0;
+    color: #193b54;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.fi-simple-heading p {
+    margin: 6px 0 0;
+    color: #728394;
+    font-size: 13px;
+}
+
+.fi-simple-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.fi-simple-actions .fi-button {
+    min-height: 38px;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Main statistics */
+
+.fi-simple-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.fi-simple-stat {
+    padding: 17px 18px;
+    background: #fff;
+    border: 1px solid #e2e8ee;
+    border-radius: 9px;
+}
+
+.fi-simple-stat span {
+    display: block;
+    color: #687e90;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fi-simple-stat strong {
+    display: block;
+    margin-top: 9px;
+    color: #1b4d70;
+    font-size: 28px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.fi-simple-stat-warning strong {
+    color: #a66d18;
+}
+
+.fi-simple-stat-danger strong {
+    color: #bd3d3d;
+}
+
+/* Sections */
+
+.fi-simple-section {
+    min-width: 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e1e7ed;
+    border-radius: 9px;
+}
+
+.fi-simple-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.fi-simple-section-heading h3 {
+    margin: 0;
+    color: #213f56;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.fi-simple-section-heading p {
+    margin: 5px 0 0;
+    color: #7b8d9d;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.fi-simple-count {
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #f0f4f7;
+    color: #536c80;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Review status */
+
+.fi-review-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.fi-review-summary > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px;
+    border: 1px solid #e8edf1;
+    border-radius: 7px;
+    color: #526b7d;
+    font-size: 12px;
+}
+
+.fi-review-summary > div strong {
+    margin-left: auto;
+    color: #243f54;
+    font-size: 18px;
+}
+
+.fi-simple-status {
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    border-radius: 50%;
+}
+
+.fi-status-pending {
+    background: #d39b32;
+}
+
+.fi-status-accepted {
+    background: #369568;
+}
+
+.fi-status-correction {
+    background: #d05252;
+}
+
+/* Tables */
+
+.fi-simple-table {
+    min-width: 950px;
+}
+
+.fi-simple-table thead th {
+    padding: 12px 14px;
+    background: #f5f7f9;
+    color: #64798a;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.fi-simple-table tbody td {
+    padding: 13px 14px;
+    color: #435b6d;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.fi-simple-table tbody tr:hover {
+    background: #f8fafb;
+}
+
+.fi-simple-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.fi-simple-view {
+    display: inline-block;
+    padding: 6px 11px;
+    border: 1px solid #d7e4ed;
+    border-radius: 6px;
+    color: #1769aa;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.fi-simple-view:hover {
+    background: #edf5fb;
+}
+
+/* Status badges */
+
+.fi-simple-badge {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.fi-simple-badge-neutral {
+    background: #edf1f4;
+    color: #617484;
+}
+
+.fi-simple-badge-success {
+    background: #e7f5ed;
+    color: #28774d;
+}
+
+.fi-simple-badge-warning {
+    background: #fff4df;
+    color: #976519;
+}
+
+.fi-simple-badge-danger {
+    background: #fdeaea;
+    color: #b53636;
+}
+
+.fi-simple-badge-info {
+    background: #e8f2fb;
+    color: #286a9e;
+}
+
+/* Water level and map data */
+
+.fi-simple-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.fi-simple-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf1f4;
+}
+
+.fi-simple-list-item:last-child {
+    border-bottom: none;
+}
+
+.fi-simple-list-item > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.fi-simple-list-item > div strong {
+    color: #314f65;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.fi-simple-list-item > div span {
+    color: #8293a1;
+    font-size: 11px;
+}
+
+.fi-simple-water-level {
+    flex-shrink: 0;
+    color: #1769aa;
+    font-size: 13px;
+}
+
+.fi-simple-map-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    border-radius: 7px;
+    background: #f3f7fa;
+}
+
+.fi-simple-map-summary strong {
+    color: #1769aa;
+    font-size: 32px;
+}
+
+.fi-simple-map-summary span {
+    max-width: 350px;
+    color: #667e90;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Empty states */
+
+.fi-simple-empty {
+    padding: 24px 15px;
+    text-align: center;
+    background: #f8fafb;
+    border: 1px dashed #dce5eb;
+    border-radius: 7px;
+}
+
+.fi-simple-empty strong {
+    color: #405a6e;
+    font-size: 13px;
+}
+
+.fi-simple-empty p {
+    margin: 7px 0 0;
+    color: #7b8d9c;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .fi-simple-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .fi-simple-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .fi-simple-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fi-simple-actions {
+        width: 100%;
+    }
+
+    .fi-simple-actions .fi-button {
+        flex: 1;
+        text-align: center;
+    }
+
+    .fi-simple-stats {
+        gap: 10px;
+    }
+
+    .fi-simple-stat {
+        padding: 14px;
+    }
+
+    .fi-simple-stat strong {
+        font-size: 24px;
+    }
+
+    .fi-simple-section {
+        padding: 15px;
+    }
+
+    .fi-review-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .fi-simple-section-heading {
+        align-items: flex-start;
+    }
+}

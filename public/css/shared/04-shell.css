@@ -1,0 +1,7 @@
+/* =========================================================
+   SHARED APPLICATION SHELL
+   Reuses existing fi-* layout and responsive rules.
+========================================================= */
+
+@import url("../floodintel/02-layout.css");
+@import url("../floodintel/07-responsive-layout.css");

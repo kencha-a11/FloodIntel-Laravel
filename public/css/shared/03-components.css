@@ -1,0 +1,346 @@
+/* Cards */
+.fi-card {
+    background: var(--fi-surface);
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-md);
+    box-shadow: var(--fi-shadow-sm);
+    padding: var(--fi-space-5);
+}
+
+.fi-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--fi-space-3);
+    margin-bottom: var(--fi-space-4);
+}
+
+.fi-card-header h2,
+.fi-card-header h3 {
+    margin: 0;
+}
+
+/* Buttons */
+.fi-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 9px 16px;
+    border: 1px solid var(--fi-primary);
+    border-radius: var(--fi-radius-sm);
+    background: var(--fi-primary);
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.fi-btn:hover {
+    background: var(--fi-primary-hover);
+    border-color: var(--fi-primary-hover);
+    color: #fff;
+}
+
+.fi-btn-secondary {
+    background: #fff;
+    color: var(--fi-text);
+    border-color: var(--fi-border-strong);
+}
+
+.fi-btn-secondary:hover {
+    background: var(--fi-surface-muted);
+    color: var(--fi-text);
+}
+
+.fi-btn-danger {
+    background: var(--fi-danger);
+    border-color: var(--fi-danger);
+}
+
+.fi-btn-sm {
+    min-height: 32px;
+    padding: 6px 11px;
+    font-size: 13px;
+}
+
+/* Forms */
+.fi-form-group {
+    margin-bottom: var(--fi-space-4);
+}
+
+.fi-form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--fi-text-secondary);
+}
+
+.fi-form-control {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--fi-border-strong);
+    border-radius: var(--fi-radius-sm);
+    background: #fff;
+    color: var(--fi-text);
+}
+
+.fi-form-control:focus {
+    outline: 2px solid var(--fi-primary-soft);
+    border-color: var(--fi-primary);
+}
+
+.fi-form-help {
+    display: block;
+    margin-top: 5px;
+    color: var(--fi-text-muted);
+    font-size: 12px;
+}
+
+/* Alerts */
+.fi-alert {
+    padding: 14px 16px;
+    margin-bottom: var(--fi-space-4);
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-sm);
+}
+
+.fi-alert-success {
+    color: var(--fi-success);
+    background: var(--fi-success-bg);
+    border-color: #bbf7d0;
+}
+
+.fi-alert-warning {
+    color: var(--fi-warning);
+    background: var(--fi-warning-bg);
+    border-color: #fde68a;
+}
+
+.fi-alert-danger {
+    color: var(--fi-danger);
+    background: var(--fi-danger-bg);
+    border-color: #fecaca;
+}
+
+.fi-alert-info {
+    color: var(--fi-info);
+    background: var(--fi-info-bg);
+    border-color: #bae6fd;
+}
+
+/* Status badges */
+.fi-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--fi-text-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.fi-badge-success {
+    background: var(--fi-success-bg);
+    color: var(--fi-success);
+}
+
+.fi-badge-warning {
+    background: var(--fi-warning-bg);
+    color: var(--fi-warning);
+}
+
+.fi-badge-danger {
+    background: var(--fi-danger-bg);
+    color: var(--fi-danger);
+}
+
+.fi-badge-info {
+    background: var(--fi-info-bg);
+    color: var(--fi-info);
+}
+
+/* Tables */
+.fi-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-md);
+    background: var(--fi-surface);
+}
+
+.fi-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.fi-table th,
+.fi-table td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--fi-border);
+    vertical-align: middle;
+}
+
+.fi-table th {
+    background: var(--fi-surface-muted);
+    color: var(--fi-text-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.fi-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.fi-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Stat cards */
+.fi-stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--fi-surface);
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-md);
+    padding: var(--fi-space-5);
+    box-shadow: var(--fi-shadow-sm);
+}
+
+.fi-stat-label {
+    color: var(--fi-text-muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.fi-stat-value {
+    color: var(--fi-text);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.fi-stat-caption {
+    color: var(--fi-text-muted);
+    font-size: 12px;
+}
+
+/* =========================================================
+   COMPONENT COMPATIBILITY AND EXTENSIONS
+========================================================= */
+
+/* Page heading */
+.fi-page-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: var(--fi-space-5, 24px);
+}
+
+.fi-page-heading-content {
+    min-width: 0;
+}
+
+.fi-page-heading h1,
+.fi-page-heading h2 {
+    margin: 0;
+    color: var(--fi-text, #172536);
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.25;
+}
+
+.fi-page-heading p {
+    margin: 7px 0 0;
+    color: var(--fi-muted, #66788a);
+    font-size: 13px;
+}
+
+.fi-page-heading-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Stat card compatibility */
+.fi-stat-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.fi-stat-number {
+    color: var(--fi-text, #172536);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.fi-stat-description {
+    margin: 0;
+    color: var(--fi-muted, #66788a);
+    font-size: 12px;
+}
+
+.fi-stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+/* Status badge variants */
+.fi-badge-blue {
+    background: #eaf3ff;
+    color: #1d5fa7;
+}
+
+.fi-badge-green {
+    background: #e9f7ef;
+    color: #16804a;
+}
+
+.fi-badge-yellow {
+    background: #fff5df;
+    color: #a8660a;
+}
+
+.fi-badge-red {
+    background: #fff0f1;
+    color: #b42332;
+}
+
+.fi-badge-gray {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+/* Responsive page heading */
+@media (max-width: 650px) {
+    .fi-page-heading {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .fi-page-heading h1,
+    .fi-page-heading h2 {
+        font-size: 21px;
+    }
+
+    .fi-page-heading-actions {
+        justify-content: flex-start;
+    }
+}

@@ -1,0 +1,168 @@
+/* =========================================================
+   SHARED SIDEBAR ACCOUNT PANEL
+========================================================= */
+
+.fi-sidebar-account {
+    margin-top: auto;
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.fi-sidebar-account-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.fi-sidebar-account .fi-user-avatar {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.fi-sidebar-account .fi-user-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 4px;
+}
+
+.fi-sidebar-account .fi-user-details strong {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fi-sidebar-account .fi-user-details small {
+    color: #aebfd2;
+    font-size: 11px;
+}
+
+.fi-sidebar-account-form {
+    width: 100%;
+    margin: 0;
+}
+
+.fi-sidebar-account-logout {
+    width: 100%;
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.fi-sidebar-account-logout:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+.fi-sidebar-account-logout-icon {
+    font-size: 16px;
+    line-height: 1;
+}
+
+/* =========================================================
+   SIDEBAR LAYOUT FIX
+   Keep navigation flexible and account panel compact.
+========================================================= */
+
+.fi-sidebar {
+    height: 100vh;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.fi-nav {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.fi-sidebar-account {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 0;
+    margin-top: auto;
+    padding: 12px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: visible;
+}
+
+.fi-sidebar-account-user {
+    flex: 0 0 auto;
+    min-height: 42px;
+}
+
+.fi-sidebar-account-form {
+    flex: 0 0 auto;
+}
+
+.fi-sidebar-account-logout {
+    min-height: 36px;
+}
+
+
+/* =========================================================
+   SIDEBAR ACCOUNT AVATAR - PERFECT CIRCLE
+========================================================= */
+
+.fi-sidebar-account .fi-user-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    flex: 0 0 42px;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    text-align: center;
+}
+
+.fi-sidebar-account .fi-user-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.fi-sidebar-account .fi-user-details small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

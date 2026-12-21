@@ -1,0 +1,174 @@
+/* =========================================================
+   TABLES
+========================================================= */
+
+.fi-table-wrap,
+.fi-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--fi-border);
+    border-radius: 10px;
+    background: #fff;
+}
+
+.fi-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 13px;
+}
+
+.fi-table-wrapper .fi-table {
+    min-width: 750px;
+}
+
+.fi-table th,
+.fi-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #e8edf2;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.fi-table th {
+    color: #526578;
+    background: #f5f8fb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.45px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.fi-table td {
+    color: #33475b;
+}
+
+.fi-table tbody tr {
+    transition: background var(--fi-transition);
+}
+
+.fi-table tbody tr:hover {
+    background: #f7fbff;
+}
+
+.fi-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.fi-table td strong {
+    color: var(--fi-text);
+}
+
+.fi-pagination {
+    margin-top: 20px;
+}
+
+.fi-pagination nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.fi-pagination a,
+.fi-pagination span {
+    font-size: 13px;
+}
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.fi-status,
+.fi-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 9px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.fi-status {
+    color: var(--fi-info);
+    background: var(--fi-info-soft);
+}
+
+.fi-badge-red {
+    color: #992631;
+    background: #fff0f1;
+    border-color: #f8d4d8;
+}
+
+.fi-badge-yellow {
+    color: #87540b;
+    background: #fff5df;
+    border-color: #f4e2b6;
+}
+
+.fi-badge-green {
+    color: #176b40;
+    background: #e9f7ef;
+    border-color: #ccebd9;
+}
+
+.fi-badge-blue {
+    color: #1d568f;
+    background: #eaf3ff;
+    border-color: #d2e5fa;
+}
+
+.fi-badge-gray {
+    color: #526171;
+    background: #edf1f5;
+    border-color: #dce4ec;
+}
+
+/* =========================================================
+   ALERTS AND INFORMATION
+========================================================= */
+
+.fi-alert {
+    padding: 14px 17px;
+    margin-bottom: 18px;
+    border: 1px solid var(--fi-border);
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.fi-alert-success {
+    color: #176b40;
+    border-color: #ccebd9;
+    background: var(--fi-success-soft);
+}
+
+.fi-alert-danger {
+    color: #992631;
+    border-color: #f8d4d8;
+    background: var(--fi-danger-soft);
+}
+
+.fi-alert ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.fi-map-note {
+    padding: 16px;
+    border: 1px solid #d5e6f8;
+    border-radius: 9px;
+    color: #1e527f;
+    background: #eff7ff;
+    font-size: 13px;
+}
+
+.fi-map-note p {
+    margin: 8px 0 0;
+    line-height: 1.55;
+}

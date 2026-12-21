@@ -1,0 +1,170 @@
+/* =========================================================
+   BDRRMO DASHBOARD
+========================================================= */
+
+.fi-bdrrmo-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Barangay overview */
+.fi-bdrrmo-overview {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px;
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-md);
+    background: var(--fi-surface);
+    box-shadow: var(--fi-shadow-sm);
+}
+
+.fi-bdrrmo-overview h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.fi-bdrrmo-overview p {
+    margin: 8px 0 16px;
+    color: var(--fi-muted);
+    font-size: 13px;
+}
+
+.fi-bdrrmo-location {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border: 1px solid var(--fi-border);
+    border-radius: var(--fi-radius-sm);
+    background: var(--fi-surface-subtle);
+}
+
+.fi-bdrrmo-location strong {
+    color: var(--fi-primary);
+}
+
+.fi-bdrrmo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Dashboard statistics */
+.fi-bdrrmo-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.fi-bdrrmo-stat-card {
+    min-width: 0;
+}
+
+.fi-bdrrmo-stat-card h3 {
+    margin: 0;
+    color: var(--fi-muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.fi-bdrrmo-stat-card .fi-stat-number {
+    margin-top: 10px;
+}
+
+.fi-bdrrmo-stat-card .fi-stat-description {
+    margin-top: 8px;
+}
+
+/* Report table */
+.fi-bdrrmo-report-name {
+    font-weight: 700;
+    color: var(--fi-text);
+}
+
+.fi-bdrrmo-report-meta {
+    margin-top: 4px;
+    color: var(--fi-muted);
+    font-size: 12px;
+}
+
+.fi-bdrrmo-water-level {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* SitRep summary */
+.fi-bdrrmo-sitrep-summary {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 8px;
+}
+
+.fi-bdrrmo-sitrep-summary .fi-stat-number {
+    font-size: 30px;
+}
+
+.fi-bdrrmo-sitrep-description {
+    color: var(--fi-muted);
+    font-size: 13px;
+}
+
+/* Empty state */
+.fi-empty-state {
+    padding: 36px 20px;
+    text-align: center;
+}
+
+.fi-empty-state h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.fi-empty-state p {
+    margin: 0 0 20px;
+    color: var(--fi-muted);
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .fi-bdrrmo-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .fi-bdrrmo-overview {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .fi-bdrrmo-actions {
+        width: 100%;
+    }
+
+    .fi-bdrrmo-actions .fi-btn {
+        flex: 1;
+    }
+
+    .fi-bdrrmo-stat-grid {
+        gap: 12px;
+    }
+
+    .fi-bdrrmo-sitrep-summary {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 420px) {
+    .fi-bdrrmo-stat-grid {
+        grid-template-columns: 1fr;
+    }
+}

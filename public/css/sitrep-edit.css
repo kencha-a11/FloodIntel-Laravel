@@ -1,0 +1,21 @@
+.sitrep-edit-page { max-width: 1100px; margin: 0 auto; }
+.sitrep-edit-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px; margin-bottom: 22px; }
+.sitrep-edit-header h2 { margin: 0 0 5px; font-size: 21px; }
+.sitrep-edit-header p { margin: 0; color: var(--fi-muted); font-size: 13px; }
+.sitrep-edit-card { padding: 24px; margin-bottom: 20px; }
+.sitrep-edit-card h3 { margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid var(--fi-border); font-size: 16px; }
+.sitrep-edit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.sitrep-edit-field { min-width: 0; }
+.sitrep-edit-field.full-width { grid-column: 1 / -1; }
+.sitrep-edit-field label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--fi-text); }
+.sitrep-edit-field .fi-input { width: 100%; min-height: 42px; }
+.sitrep-edit-field textarea { resize: vertical; }
+.sitrep-edit-field small { display: block; margin-top: 5px; color: var(--fi-muted); font-size: 11px; }
+.sitrep-edit-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
+@media (max-width: 650px) {
+    .sitrep-edit-grid { grid-template-columns: 1fr; }
+    .sitrep-edit-field.full-width { grid-column: auto; }
+    .sitrep-edit-actions { flex-direction: column-reverse; }
+    .sitrep-edit-actions .fi-button { width: 100%; }
+}

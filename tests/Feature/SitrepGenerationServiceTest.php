@@ -1,16 +1,20 @@
 <?php
 
+use App\Models\BdrrmoSitrep;
 use App\Models\FieldReport;
 use App\Models\ReportField;
 use App\Models\ReportType;
 use App\Models\Sitrep;
-use App\Services\SitrepGenerationService;
+use App\Services\Sitrep\SitrepGenerationService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Str;
 
 uses(RefreshDatabase::class);
 
-function makeWaterLevelReportForSitrep(?string $locationName, mixed $waterLevel): FieldReport
-{
+function makeWaterLevelReportForSitrep(
+    ?string $locationName,
+    mixed $waterLevel
+): BdrrmoSitrep {
     $reportType = ReportType::create([
         'name' => 'Water Level Monitoring',
         'slug' => 'water-level-monitoring',
@@ -43,23 +47,40 @@ function makeWaterLevelReportForSitrep(?string $locationName, mixed $waterLevel)
         'value' => $waterLevel,
     ]);
 
-    return $report;
+    // Create an approved barangay SitRep.
+    $bdrrmoSitrep = BdrrmoSitrep::create([
+        'reference' => 'TEST-'.Str::uuid(),
+        'barangay' => 'San Juan',
+        'report_count' => 1,
+        'narrative' => 'Test barangay situational report.',
+        'status' => 'approved',
+        'submitted_at' => now(),
+    ]);
+
+    // Attach the field report to the approved BDRRMO SitRep.
+    $bdrrmoSitrep->fieldReports()->attach($report->id);
+
+    return $bdrrmoSitrep;
 }
 
-function sitrepGenerationPeriod(): array
+function sitrepGenerationPeriod(int $bdrrmoSitrepId): array
 {
     return [
         'subject' => 'Test SITREP',
         'start_at' => now()->subDay()->toDateTimeString(),
         'end_at' => now()->addDay()->toDateTimeString(),
+        'bdrrmo_sitrep_ids' => [$bdrrmoSitrepId],
     ];
 }
 
 it('stores verified water-level readings without configured thresholds', function (?string $locationName, string $expectedStation) {
-    makeWaterLevelReportForSitrep($locationName, '1.85');
+    $bdrrmoSitrep = makeWaterLevelReportForSitrep(
+        $locationName,
+        '1.85'
+    );
 
     $sitrep = app(SitrepGenerationService::class)->generate(
-        sitrepGenerationPeriod()
+        sitrepGenerationPeriod($bdrrmoSitrep->id)
     );
 
     $station = $sitrep->stations()->firstOrFail();
@@ -75,19 +96,34 @@ it('stores verified water-level readings without configured thresholds', functio
     'unnamed location' => ['', 'San Juan'],
 ]);
 
-it('rejects a water-level reading that is missing or invalid', function (mixed $waterLevel) {
-    makeWaterLevelReportForSitrep('Sampaloc', $waterLevel);
+it('rejects a water-level reading that is missing or invalid', function (
+    mixed $waterLevel,
+    string $expectedMessage
+) {
+    $bdrrmoSitrep = makeWaterLevelReportForSitrep(
+        'Sampaloc',
+        $waterLevel
+    );
 
     expect(fn () => app(SitrepGenerationService::class)->generate(
-        sitrepGenerationPeriod()
+        sitrepGenerationPeriod($bdrrmoSitrep->id)
     ))->toThrow(
         RuntimeException::class,
-        'has a missing or invalid water-level reading'
+        $expectedMessage
     );
 
     expect(Sitrep::count())->toBe(0);
 })->with([
-    'non-numeric' => ['high'],
-    'negative' => ['-1'],
-    'empty' => [''],
+    'non-numeric' => [
+        'high',
+        "Field 'water_level_m' has an invalid value",
+    ],
+    'negative' => [
+        '-1',
+        "Field 'water_level_m' has an invalid value",
+    ],
+    'empty' => [
+        '',
+        "Field 'water_level_m' is missing",
+    ],
 ]);

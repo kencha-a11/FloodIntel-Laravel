@@ -1,0 +1,457 @@
+/* =========================================================
+   MDRRMO DASHBOARD DESIGN
+========================================================= */
+
+.fi-mdrrmo-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.fi-mdrrmo-heading {
+    align-items: center;
+    padding: 8px 0 4px;
+}
+
+.fi-eyebrow {
+    display: block;
+    margin-bottom: 7px;
+    color: #648096;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+}
+
+.fi-page-heading h2 {
+    margin: 0;
+    color: #163b56;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.6px;
+}
+
+.fi-page-heading p,
+.fi-section-heading p,
+.fi-panel-header p {
+    margin: 7px 0 0;
+    color: #718497;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.fi-dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.fi-dashboard-actions .fi-button {
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 16px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.fi-dashboard-actions .fi-button-primary {
+    background: #1769aa;
+    color: #fff;
+    border: 1px solid #1769aa;
+}
+
+.fi-dashboard-actions .fi-button-primary:hover {
+    background: #12598f;
+}
+
+.fi-dashboard-actions .fi-button-secondary {
+    background: #fff;
+    color: #294c65;
+    border: 1px solid #d8e2ea;
+}
+
+.fi-dashboard-actions .fi-button-secondary:hover {
+    background: #f3f7fa;
+}
+
+.fi-section-heading {
+    margin-bottom: 14px;
+}
+
+.fi-section-heading h2 {
+    margin: 0;
+    color: #1c3c53;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.fi-mdrrmo-statistics {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.fi-mdrrmo-dashboard .fi-stat-card {
+    min-width: 0;
+    padding: 19px;
+    border: 1px solid #e2eaf0;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(27, 57, 79, 0.035);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.fi-mdrrmo-dashboard .fi-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(27, 57, 79, 0.075);
+}
+
+.fi-stat-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.fi-stat-label {
+    color: #657c8f;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.fi-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    border-radius: 9px;
+    background: #edf4fa;
+    color: #28648f;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.fi-mdrrmo-dashboard .fi-stat-number {
+    margin-top: 13px;
+    color: #173d58;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.fi-stat-caption {
+    margin-top: 8px;
+    color: #8798a7;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.fi-stat-card-blue {
+    border-top: 3px solid #347db7 !important;
+}
+
+.fi-stat-card-teal {
+    border-top: 3px solid #219b91 !important;
+}
+
+.fi-stat-card-red {
+    border-top: 3px solid #d65d5d !important;
+}
+
+.fi-stat-card-amber {
+    border-top: 3px solid #d6a13d !important;
+}
+
+.fi-stat-card-green {
+    border-top: 3px solid #459c70 !important;
+}
+
+.fi-stat-card-teal .fi-stat-icon {
+    background: #e8f7f5;
+    color: #21877f;
+}
+
+.fi-stat-card-red .fi-stat-icon {
+    background: #fff0f0;
+    color: #c24e4e;
+}
+
+.fi-stat-card-amber .fi-stat-icon {
+    background: #fff7e8;
+    color: #a9771d;
+}
+
+.fi-stat-card-green .fi-stat-icon {
+    background: #eaf7ef;
+    color: #34815b;
+}
+
+.fi-mdrrmo-review-panel {
+    padding: 22px;
+}
+
+.fi-mdrrmo-review-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.fi-review-description {
+    display: block;
+    margin-top: 7px;
+    color: #8596a5;
+    font-size: 11px;
+}
+
+.fi-mdrrmo-table-header {
+    align-items: center;
+    gap: 16px;
+}
+
+.fi-count-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 7px 12px;
+    border-radius: 30px;
+    background: #edf4f9;
+    color: #315c7b;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.fi-mdrrmo-table {
+    min-width: 1000px;
+}
+
+.fi-mdrrmo-table th {
+    background: #f5f8fb;
+    color: #63798b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.35px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.fi-mdrrmo-table td {
+    color: #435c70;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.fi-mdrrmo-table tbody tr:hover {
+    background: #f7fafc;
+}
+
+.fi-report-id {
+    color: #1769aa;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.fi-report-type {
+    display: inline-block;
+    max-width: 180px;
+    color: #34566e;
+    font-weight: 650;
+    line-height: 1.5;
+}
+
+.fi-water-level {
+    color: #175e8e;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.fi-mdrrmo-overview-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+.fi-water-metric-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.fi-water-metric-item:last-child {
+    border-bottom: none;
+}
+
+.fi-water-metric-location {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.fi-water-metric-location strong {
+    color: #2a4b63;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.fi-water-metric-value {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #eaf4fb;
+    color: #1769aa;
+    font-size: 13px;
+}
+
+.fi-mdrrmo-map-note {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 170px;
+    padding: 20px;
+    border: 1px solid #e1ebf3;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #f5faff, #eef6fa);
+}
+
+.fi-map-data-count {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fi-map-data-number {
+    color: #1769aa;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.fi-map-data-label {
+    color: #34556d;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.fi-mdrrmo-map-note p {
+    max-width: 440px;
+    margin: 14px 0 0;
+    color: #71879a;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.fi-mdrrmo-dashboard .fi-empty-state {
+    padding: 34px 20px;
+    text-align: center;
+}
+
+.fi-empty-state-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #eaf6ef;
+    color: #39815b;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.fi-mdrrmo-dashboard .fi-empty-state h3 {
+    margin: 0;
+    color: #345269;
+    font-size: 14px;
+}
+
+.fi-mdrrmo-dashboard .fi-empty-state p {
+    margin: 7px 0 0;
+    color: #8193a3;
+    font-size: 12px;
+}
+
+.fi-mdrrmo-dashboard .fi-btn-sm {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 11px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Responsive dashboard */
+
+@media (max-width: 1200px) {
+    .fi-mdrrmo-statistics {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .fi-mdrrmo-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .fi-mdrrmo-overview-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .fi-mdrrmo-statistics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .fi-mdrrmo-dashboard .fi-stat-card {
+        padding: 14px;
+    }
+
+    .fi-mdrrmo-dashboard .fi-stat-number {
+        font-size: 26px;
+    }
+
+    .fi-mdrrmo-review-statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .fi-mdrrmo-review-panel {
+        padding: 16px;
+    }
+
+    .fi-dashboard-actions {
+        width: 100%;
+    }
+
+    .fi-dashboard-actions .fi-button {
+        flex: 1 1 100%;
+    }
+
+    .fi-mdrrmo-table-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fi-page-heading h2 {
+        font-size: 22px;
+    }
+}

@@ -16,7 +16,7 @@ class ReportFieldValue extends Model
     protected function casts(): array
     {
         return [
-            'value' => 'array',
+            'value' => 'json',
         ];
     }
 

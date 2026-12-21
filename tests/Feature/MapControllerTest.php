@@ -3,6 +3,7 @@
 use App\Models\FieldReport;
 use App\Models\ReportField;
 use App\Models\ReportType;
+use App\Models\User;
 use Database\Seeders\ReportFieldSeeder;
 use Database\Seeders\ReportTypeSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -12,6 +13,11 @@ uses(RefreshDatabase::class);
 beforeEach(function () {
     $this->seed(ReportTypeSeeder::class);
     $this->seed(ReportFieldSeeder::class);
+
+    $this->actingAs(User::factory()->create([
+        'role' => 'field_reporter',
+        'is_active' => true,
+    ]));
 });
 
 function verifiedMapFieldReport(ReportType $reportType, array $attributes = []): FieldReport
@@ -39,7 +45,7 @@ function addDepthValue(FieldReport $report, string $depth): void
 }
 
 it('supplies the observed depth from the flood depth report field to the map', function () {
-    $reportType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $reportType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($reportType);
 
@@ -53,7 +59,7 @@ it('supplies the observed depth from the flood depth report field to the map', f
 });
 
 it('falls back to the report column when no dynamic flood depth value exists', function () {
-    $reportType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $reportType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($reportType, [
         'water_depth_m' => 0.75,
@@ -67,7 +73,7 @@ it('falls back to the report column when no dynamic flood depth value exists', f
 });
 
 it('summarizes verified flood incidents by normalized barangay name', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
     $waterLevelType = ReportType::where('slug', 'water-level-monitoring')->firstOrFail();
 
     $olderReport = verifiedMapFieldReport($incidentType, [
@@ -104,7 +110,7 @@ it('summarizes verified flood incidents by normalized barangay name', function (
 });
 
 it('only exposes verified flood incidents with coordinates and GPS accuracy', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
     $waterLevelType = ReportType::where('slug', 'water-level-monitoring')->firstOrFail();
     $evacuationType = ReportType::where('slug', 'evacuation-rescue')->firstOrFail();
 
@@ -141,7 +147,7 @@ it('only exposes verified flood incidents with coordinates and GPS accuracy', fu
 
 it('limits markers and summaries to verified flood incidents observed in the last 24 hours', function () {
     $this->travelTo('2026-11-24 12:00:00', function () {
-        $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+        $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
         $inWindow = verifiedMapFieldReport($incidentType, [
             'observed_at' => now()->subMinutes(30),
@@ -175,14 +181,8 @@ it('limits markers and summaries to verified flood incidents observed in the las
     });
 });
 
-it('assigns the expected condition for each observed depth category', function (
-    float $depth,
-    string $key,
-    string $label,
-    string $color,
-    string $fillColor
-) {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+it('assigns the expected condition for each observed depth category', function (float $depth, string $key, string $label, string $color, string $fillColor) {
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($incidentType);
 
@@ -251,7 +251,7 @@ it('assigns the expected condition for each observed depth category', function (
 ]);
 
 it('distinguishes a zero-depth observation from missing depth data', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($incidentType);
 
@@ -272,7 +272,7 @@ it('distinguishes a zero-depth observation from missing depth data', function ()
 });
 
 it('marks a barangay as no depth recorded when observations have no depth values', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     verifiedMapFieldReport($incidentType);
 
@@ -291,7 +291,7 @@ it('marks a barangay as no depth recorded when observations have no depth values
 });
 
 it('omits barangays without qualifying reports from the condition summaries', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     verifiedMapFieldReport($incidentType, [
         'barangay' => 'Balucuc',
@@ -311,7 +311,7 @@ it('omits barangays without qualifying reports from the condition summaries', fu
 });
 
 it('normalizes report barangay suffixes when matching flood zone names', function () {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     verifiedMapFieldReport($incidentType, [
         'barangay' => 'San Juan (Pob.)',
@@ -326,7 +326,7 @@ it('normalizes report barangay suffixes when matching flood zone names', functio
 });
 
 it('excludes reports without valid mapped coordinates from barangay conditions', function (array $attributes) {
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($incidentType, array_merge([
         'barangay' => 'Balucuc',
@@ -352,7 +352,7 @@ it('excludes reports without valid mapped coordinates from barangay conditions',
 it('serves current observations and summaries as uncached json', function () {
     $this->freezeTime();
 
-    $incidentType = ReportType::where('slug', 'flood-incident')->firstOrFail();
+    $incidentType = ReportType::where('slug', 'flood-situation-report')->firstOrFail();
 
     $report = verifiedMapFieldReport($incidentType, [
         'gps_accuracy_m' => 12.5,
@@ -374,3 +374,4 @@ it('serves current observations and summaries as uncached json', function () {
     expect($data['barangaySummaries']['san juan']['condition']['key'])
         ->toBe('deep_flooding');
 });
+

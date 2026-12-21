@@ -4,8 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\SoftDeletes;
 
 class Sitrep extends Model
 {
@@ -22,38 +22,47 @@ class Sitrep extends Model
     {
         return $this->hasMany(FloodReport::class);
     }
+
     public function stations()
     {
         return $this->hasMany(RiverStation::class);
     }
+
     public function lifelines()
     {
         return $this->hasMany(Lifeline::class);
     }
+
     public function evacuations()
     {
         return $this->hasMany(Evacuation::class);
     }
+
     public function populations()
     {
         return $this->hasMany(AffectedPopulation::class);
     }
+
     public function casualties()
     {
         return $this->hasMany(Casualty::class);
     }
+
     public function houses()
     {
         return $this->hasMany(DamagedHouse::class);
     }
+
     public function damageCosts()
     {
         return $this->hasMany(DamageCost::class);
     }
+
     public function incidents()
     {
         return $this->hasMany(Incident::class);
     }
+
     public function assistances()
     {
         return $this->hasMany(Assistance::class);
@@ -92,7 +101,7 @@ class Sitrep extends Model
 
         $next = $last ? ((int) substr($last, strlen($prefix))) + 1 : 1;
 
-        return $prefix . str_pad((string) $next, 3, '0', STR_PAD_LEFT);
+        return $prefix.str_pad((string) $next, 3, '0', STR_PAD_LEFT);
     }
 
     public function damageCostFor(string $category): ?DamageCost
@@ -105,6 +114,16 @@ class Sitrep extends Model
         return $this->belongsToMany(
             FieldReport::class,
             'sitrep_field_reports'
+        )->withTimestamps();
+    }
+
+    public function bdrrmoSitreps(): BelongsToMany
+    {
+        return $this->belongsToMany(
+            BdrrmoSitrep::class,
+            'sitrep_bdrrmo_sitreps',
+            'sitrep_id',
+            'bdrrmo_sitrep_id'
         )->withTimestamps();
     }
 }

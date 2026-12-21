@@ -41,4 +41,8 @@ return [
             'FloodIntel/1.0'
         ),
     ],
+
+    'mapbox' => [
+        'public_token' => env('MAPBOX_PUBLIC_TOKEN'),
+    ],
 ];

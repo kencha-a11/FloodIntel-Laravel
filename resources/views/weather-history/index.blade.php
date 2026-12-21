@@ -263,8 +263,8 @@
             </div>
 
             <div class="navigation">
-                <a href="{{ route('command-center.index') }}" class="button secondary">
-                    Command Center
+                <a href="{{ route('mdrrmo.index') }}" class="button secondary">
+                    MDRRMO
                 </a>
                 <a href="{{ route('map.index') }}" class="button secondary">
                     Flood Map

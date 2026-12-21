@@ -1,0 +1,178 @@
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.fi-button,
+.fi-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 39px;
+    padding: 9px 15px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #fff;
+    background: var(--fi-primary);
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.25;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background var(--fi-transition), border-color var(--fi-transition), box-shadow var(--fi-transition), transform var(--fi-transition);
+}
+
+.fi-button:hover,
+.fi-btn:hover,
+.fi-btn-primary:hover {
+    color: #fff;
+    background: var(--fi-primary-hover);
+    box-shadow: 0 3px 8px rgb(23 105 170 / 16%);
+}
+
+.fi-button:active,
+.fi-btn:active {
+    transform: translateY(1px);
+}
+
+.fi-button-secondary,
+.fi-btn-secondary {
+    border-color: var(--fi-border-strong);
+    color: #34485c;
+    background: #fff;
+}
+
+.fi-button-secondary:hover,
+.fi-btn-secondary:hover {
+    border-color: #b7c8d8;
+    color: var(--fi-text);
+    background: #f5f8fb;
+}
+
+.fi-btn-primary {
+    color: #fff;
+    background: var(--fi-primary);
+}
+
+.fi-btn-danger {
+    border-color: var(--fi-danger);
+    color: #fff;
+    background: var(--fi-danger);
+}
+
+.fi-btn-danger:hover {
+    color: #fff;
+    background: #941c29;
+}
+
+.fi-btn-sm {
+    min-height: 32px;
+    padding: 6px 11px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.fi-form-actions .fi-btn {
+    min-width: 120px;
+}
+
+/* =========================================================
+   FORMS AND INPUTS
+========================================================= */
+
+.fi-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.fi-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.fi-form-group label,
+.fi-label {
+    display: block;
+    margin-bottom: 2px;
+    color: #34485c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.fi-input,
+.fi-select,
+.fi-textarea,
+.fi-form-group input,
+.fi-form-group select,
+.fi-form-group textarea {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--fi-border-strong);
+    border-radius: 8px;
+    color: var(--fi-text);
+    background: #fff;
+    font: inherit;
+    font-size: 13px;
+    transition: border-color var(--fi-transition), box-shadow var(--fi-transition);
+}
+
+.fi-input:hover,
+.fi-select:hover,
+.fi-textarea:hover,
+.fi-form-group input:hover,
+.fi-form-group select:hover,
+.fi-form-group textarea:hover {
+    border-color: #9eb5c9;
+}
+
+.fi-input:focus,
+.fi-select:focus,
+.fi-textarea:focus,
+.fi-form-group input:focus,
+.fi-form-group select:focus,
+.fi-form-group textarea:focus {
+    border-color: var(--fi-primary);
+    outline: 0;
+    box-shadow: 0 0 0 3px rgb(23 105 170 / 12%);
+}
+
+.fi-textarea,
+.fi-form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.fi-field-error {
+    color: var(--fi-danger);
+    font-size: 12px;
+}
+
+.fi-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.fi-filter-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.fi-filter-form .fi-input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.fi-section-divider {
+    margin: 26px 0;
+    border: 0;
+    border-top: 1px solid var(--fi-border);
+}

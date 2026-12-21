@@ -1,0 +1,105 @@
+/* =========================================================
+   FLOODINTEL DESIGN SYSTEM
+   Municipal Disaster Monitoring & Reporting System
+   Consolidated stylesheet — preserves existing fi-* classes
+========================================================= */
+
+:root {
+    color-scheme: light;
+
+    /* Brand */
+    --fi-primary: #1769aa;
+    --fi-primary-hover: #12588f;
+    --fi-primary-dark: #123b57;
+    --fi-primary-soft: #eaf3fb;
+    --fi-accent: #16a085;
+
+    /* Semantic colors */
+    --fi-success: #16804a;
+    --fi-success-soft: #e9f7ef;
+    --fi-warning: #a8660a;
+    --fi-warning-soft: #fff5df;
+    --fi-danger: #b42332;
+    --fi-danger-soft: #fff0f1;
+    --fi-info: #1d5fa7;
+    --fi-info-soft: #eaf3ff;
+
+    /* Surfaces and text */
+    --fi-background: #f3f6f9;
+    --fi-surface: #ffffff;
+    --fi-surface-subtle: #f8fafc;
+    --fi-border: #dce4ec;
+    --fi-border-strong: #c5d1dd;
+    --fi-text: #172536;
+    --fi-muted: #66788a;
+    --fi-sidebar-width: 258px;
+
+    /* Shape, spacing, and elevation */
+    --fi-radius-sm: 7px;
+    --fi-radius-md: 11px;
+    --fi-radius-lg: 15px;
+    --fi-shadow-sm: 0 1px 3px rgb(20 40 60 / 5%);
+    --fi-shadow-md: 0 8px 24px rgb(20 40 60 / 8%);
+    --fi-transition: 160ms ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--fi-text);
+    background: var(--fi-background);
+    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea,
+summary {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: var(--fi-primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--fi-primary-hover);
+}
+
+button {
+    cursor: pointer;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+:focus-visible {
+    outline: 3px solid rgb(23 105 170 / 25%);
+    outline-offset: 2px;
+}

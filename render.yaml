@@ -20,20 +20,12 @@ services:
         value: false
       - key: APP_URL
         value: https://floodintel-laravel.onrender.com
-      - key: APP_KEY
-        sync: false
       - key: DB_CONNECTION
         value: pgsql
-      - key: DB_HOST
-        sync: false
       - key: DB_PORT
         value: "5432"
       - key: DB_DATABASE
         value: postgres
-      - key: DB_USERNAME
-        sync: false
-      - key: DB_PASSWORD
-        sync: false
       - key: DB_SSLMODE
         value: require
       - key: SESSION_DRIVER
@@ -44,17 +36,12 @@ services:
         value: database
       - key: FILESYSTEM_DISK
         value: supabase
-      - key: SUPABASE_S3_KEY
-        sync: false
-      - key: SUPABASE_S3_SECRET
-        sync: false
       - key: SUPABASE_S3_REGION
         value: ap-southeast-1
       - key: SUPABASE_S3_BUCKET
         value: floodintel-files
-      - key: SUPABASE_S3_ENDPOINT
-        sync: false
       - key: SESSION_SECURE_COOKIE
         value: "true"
       - key: LOG_LEVEL
         value: info
+

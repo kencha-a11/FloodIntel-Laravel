@@ -1,9 +1,8 @@
 FROM php:8.3-cli
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    git unzip zip libpng-dev libonig-dev libxml2-dev libpq-dev libzip-dev \
-    && docker-php-ext-install pdo pdo_pgsql pgsql gd mbstring zip bcmath intl \
-    && rm -rf /var/lib/apt/lists/*
+ADD --chmod=0755 https://github.com/mlocati/docker-php-extension-installer/releases/latest/download/install-php-extensions /usr/local/bin/
+
+RUN install-php-extensions pdo_pgsql pgsql gd mbstring zip bcmath intl
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
@@ -19,4 +18,4 @@ RUN composer dump-autoload --optimize \
 
 EXPOSE 8080
 
-CMD php artisan migrate --force && php artisan config:cache && php artisan route:cache && php artisan view:cache && php artisan serve --host=0.0.0.0 --port=${PORT:-8080}
+CMD php artisan serve --host=0.0.0.0 --port=${PORT:-8080}

@@ -5,6 +5,11 @@ services:
     plan: free
     dockerfilePath: ./Dockerfile
     healthCheckPath: /up
+    preDeployCommand: |
+      php artisan migrate --force
+      php artisan config:cache
+      php artisan route:cache
+      php artisan view:cache
     envVars:
       - key: APP_ENV
         value: production

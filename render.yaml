@@ -1,18 +1,10 @@
 services:
   - type: web
     name: floodintel-laravel
-    runtime: php
+    runtime: docker
     plan: free
-    buildCommand: |
-      composer install --no-dev --optimize-autoloader --no-interaction
-      npm ci
-      npm run build
-      php artisan migrate --force
-      php artisan storage:link || true
-      php artisan config:cache
-      php artisan route:cache
-      php artisan view:cache
-    startCommand: php artisan serve --host=0.0.0.0 --port=$PORT
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up
     envVars:
       - key: APP_ENV
         value: production
@@ -44,4 +36,3 @@ services:
         value: "true"
       - key: LOG_LEVEL
         value: info
-
